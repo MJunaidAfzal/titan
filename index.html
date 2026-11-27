@@ -1,0 +1,1377 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#100E0C">
+<title>Titan Profit Labs | The Engineering of Profit for the Trades (Dark)</title>
+<meta name="description" content="Titan Profit Labs engineers the systems that turn busy shops into profitable machines. Business coaching, on-site training and the Titan Revenue Engine™ for residential trades owners.">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="../shared/img/logo.png">
+<script>
+(function(){var d=document.documentElement;d.className+=' js';
+var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(rm){d.className+=' rm'}else{d.className+=' ld'}
+/* failsafe: never keep anything hidden */
+setTimeout(function(){if(window.__hideLoader){window.__hideLoader()}else{d.classList.remove('ld');var l=document.getElementById('loader');if(l)l.style.display='none'}if(!window.__tplReady)d.classList.add('safe')},5000);
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--o:#FF8C00;--o2:#FF9F2E;--peach:#FFB77D;--tan:#D5BAA8;--tan2:#DDC1AE;--sand:#EFE6DE;--ivory:#F8F5F0;--brown:#62574F;--deep:#1A140D;--char:#2A2829;--card:#34302f;--light:#F5F5F5;--white:#fff;--muted:#6f655e;
+--grad:linear-gradient(135deg,var(--peach) 0%,var(--o) 62%);--gx:linear-gradient(90deg,var(--peach),var(--o));
+--pad:clamp(20px,4.4vw,64px);--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:hidden}
+body{font-family:'Poppins',system-ui,sans-serif;color:var(--deep);background:var(--ivory);overflow-x:hidden;font-size:16px;line-height:1.6}
+html.ld body{overflow:hidden}
+h1,h2,h3,h4,.u{font-family:'Urbanist',sans-serif}
+h2{font-size:clamp(34px,4.6vw,64px);font-weight:800;letter-spacing:-.04em;line-height:1}
+h3{font-weight:800;letter-spacing:-.02em;line-height:1.08}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+sup.tm{font-size:.42em;vertical-align:super;margin-left:2px;letter-spacing:0}
+.wrap{max-width:1312px;margin:0 auto;padding:0 var(--pad);position:relative;z-index:2}
+section{position:relative}
+.sec{padding:clamp(80px,10vw,140px) 0;overflow:hidden}
+.ivory{background:var(--ivory)}.white{background:#fff}.sand{background:var(--sand)}
+.dark{background:var(--char);color:#fff}
+.dark p{color:#cbbfb5}
+.pill{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;color:var(--o)}
+.pill:before{content:"";width:28px;height:2px;background:currentColor;transform-origin:left;transition:transform 1s var(--ease) .2s}
+html.js .pill.rv:not(.in):before{transform:scaleX(0)}
+.dark .pill{color:var(--peach)}
+.lead{font-size:clamp(15px,1.2vw,17px);line-height:1.75;color:var(--muted);max-width:560px}
+.grad-t{background:var(--gx);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ul{background-image:var(--gx);background-repeat:no-repeat;background-position:0 92%;background-size:0% .12em;transition:background-size 1.1s var(--ease) .35s;padding-bottom:.04em}
+.ul.in,.ul:hover,html:not(.js) .ul,html.safe .ul{background-size:100% .12em}
+.hd{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:clamp(36px,5vw,60px);flex-wrap:wrap}
+.hd h2{margin-top:16px}
+.hd>div:first-child{max-width:780px}
+.hd p{max-width:440px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 18px 15px 26px;border-radius:999px;font-weight:500;font-size:15px;background:var(--o);color:#fff;transition:background .3s,color .3s,box-shadow .3s;white-space:nowrap;position:relative;will-change:transform}
+.btn:hover{box-shadow:0 14px 34px rgba(255,140,0,.35)}
+.btn.dk{background:var(--deep)}
+.btn.dk:hover{box-shadow:0 14px 34px rgba(26,20,13,.3)}
+.btn.wt{background:#fff;color:var(--deep)}
+.btn.ghost{background:transparent;border:1.5px solid currentColor;color:var(--deep);padding:14px 26px}
+.dark .btn.ghost{color:#fff}
+.btn .ar{width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.22);display:grid;place-items:center;font-size:13px;transition:transform .35s var(--ease)}
+.btn.wt .ar{background:rgba(255,140,0,.15);color:var(--o)}
+.btn:hover .ar{transform:translateX(3px) rotate(-45deg)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{background:var(--sand);border-radius:999px;padding:7px 14px;font-size:13px;color:var(--brown)}
+.sand .tags span{background:#fff}
+.dark .tags span{background:rgba(255,255,255,.08);color:#e9ddd3}
+
+/* reveal system (gated by html.js) */
+html.js .rv{opacity:0;transform:translateY(38px);transition:opacity 1s var(--ease),transform 1.1s var(--ease);transition-delay:var(--d,0s)}
+html.js .rv.in,html.safe .rv{opacity:1;transform:none}
+html.js .wipe{clip-path:polygon(0 0,0 0,-25% 100%,0 100%);transition:clip-path 1.5s cubic-bezier(.7,0,.2,1);transition-delay:var(--d,0s)}
+html.js .wipe.in,html.safe .wipe{clip-path:polygon(0 0,125% 0,100% 100%,0 100%)}
+html.rm .rv,html.rm .wipe{opacity:1!important;transform:none!important;clip-path:none!important;transition:none!important}
+
+/* image frames with inner parallax */
+.pim{position:relative;overflow:hidden;border-radius:30px;background:var(--char)}
+.pim img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pim.bar:after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:var(--gx);z-index:2}
+
+/* outline background words */
+.bgword{position:absolute;left:0;white-space:nowrap;font:900 clamp(120px,19vw,300px)/1 'Urbanist';letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.5px rgba(98,87,79,.13);pointer-events:none;z-index:1;user-select:none}
+.dark .bgword{-webkit-text-stroke:1.5px rgba(255,183,125,.09)}
+
+/* progress line */
+#prog{position:fixed;top:0;left:0;right:0;height:3px;background:var(--gx);transform-origin:left;transform:scaleX(0);z-index:120;pointer-events:none}
+
+/* ===== LOADER ===== */
+#loader{position:fixed;inset:0;z-index:200;display:none}
+html.ld #loader{display:block}
+#loader .lp{position:absolute;inset:0;background:linear-gradient(135deg,var(--peach) 0%,var(--o) 70%)}
+#loader .lp1{clip-path:polygon(0 0,64.5% 0,44.5% 100%,0 100%)}
+#loader .lp2{clip-path:polygon(64% 0,100% 0,100% 100%,44% 100%)}
+#loader .lc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;z-index:3;padding:20px}
+#loader .plate{background:none;border-radius:0;padding:0;box-shadow:none}
+#loader .plate img{height:clamp(72px,9vw,104px);width:auto;filter:drop-shadow(0 10px 24px rgba(98,50,0,.25))}
+#loader .meter{width:min(320px,70vw)}
+#loader .track{height:2px;background:rgba(26,20,13,.18);border-radius:2px;overflow:hidden}
+#loader .track i{display:block;height:100%;background:var(--deep);transform-origin:left;transform:scaleX(0)}
+#loader .row{display:flex;justify-content:space-between;align-items:baseline;margin-top:12px;color:var(--deep)}
+#loader .row span{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500}
+#loader .cnt{font:800 44px/1 'Urbanist';letter-spacing:-.03em}
+#loader .lc{transition:opacity .45s,transform .45s}
+#loader .lp{transition:transform 1.2s cubic-bezier(.86,0,.14,1) .25s}
+#loader.lx{pointer-events:none}
+#loader.lx .lc{opacity:0;transform:translateY(-24px)}
+#loader.lx .lp1{transform:translate(-78%,-14%)}
+#loader.lx .lp2{transform:translate(78%,14%)}
+@media (prefers-reduced-motion:reduce){#loader{display:none!important}}
+
+/* ===== NAV ===== */
+.navwrap{position:fixed;top:0;left:0;right:0;z-index:100;transition:transform .5s var(--ease);pointer-events:none}
+.navwrap.hide{transform:translateY(-130%)}
+.nav{pointer-events:auto;margin:18px 40px 0;border-radius:22px;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px;background:rgba(255,255,255,.62);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.8);box-shadow:0 30px 70px rgba(98,87,79,.12);transition:background .4s,box-shadow .4s}
+.navwrap.scrolled .nav{background:rgba(255,255,255,.86);box-shadow:0 22px 60px rgba(26,20,13,.2)}
+.nav .logo{height:46px;width:auto;flex:none}
+.nav ul{display:flex;gap:2px;list-style:none}
+.nav ul a{display:block;padding:10px 13px;font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--deep);border-radius:999px;transition:background .3s,color .3s}
+.nav ul a:hover{background:rgba(255,140,0,.12);color:#b35f00}
+.nav .btn{padding:12px 14px 12px 22px;font-size:14px}
+.burger{display:none;width:48px;height:48px;border-radius:16px;background:var(--deep);position:relative;flex:none}
+.burger i{position:absolute;left:14px;right:14px;height:2px;background:#fff;border-radius:2px;transition:transform .45s var(--ease),opacity .3s,top .45s var(--ease)}
+.burger i:nth-child(1){top:18px}.burger i:nth-child(2){top:24px;right:20px}.burger i:nth-child(3){top:30px}
+body.menu-open .burger i:nth-child(1){top:24px;transform:rotate(45deg)}
+body.menu-open .burger i:nth-child(2){opacity:0}
+body.menu-open .burger i:nth-child(3){top:24px;transform:rotate(-45deg)}
+#mmenu{position:fixed;inset:0;z-index:99;background:linear-gradient(150deg,var(--peach) 0%,var(--o) 65%);clip-path:polygon(0 0,100% 0,100% 0,0 0);transition:clip-path .8s cubic-bezier(.7,0,.2,1);display:flex;flex-direction:column;justify-content:center;padding:110px 28px 40px;visibility:hidden}
+body.menu-open #mmenu{clip-path:polygon(0 0,100% 0,100% 100%,0 100%);visibility:visible}
+#mmenu ul{list-style:none}
+#mmenu li{overflow:hidden}
+#mmenu li a{display:flex;align-items:baseline;gap:14px;font:800 clamp(40px,11vw,64px)/1.12 'Urbanist';letter-spacing:-.04em;color:var(--deep);transform:translateY(110%);transition:transform .7s var(--ease)}
+#mmenu li a small{font:500 12px 'Poppins';letter-spacing:.18em;color:rgba(26,20,13,.55)}
+body.menu-open #mmenu li a{transform:none}
+#mmenu li:nth-child(1) a{transition-delay:.25s}#mmenu li:nth-child(2) a{transition-delay:.31s}#mmenu li:nth-child(3) a{transition-delay:.37s}#mmenu li:nth-child(4) a{transition-delay:.43s}#mmenu li:nth-child(5) a{transition-delay:.49s}#mmenu li:nth-child(6) a{transition-delay:.55s}
+#mmenu .mfoot{margin-top:40px;opacity:0;transition:opacity .6s .6s;display:flex;flex-direction:column;gap:18px;color:var(--deep)}
+body.menu-open #mmenu .mfoot{opacity:1}
+#mmenu .mfoot p{font-size:14px}
+
+.nav-r{display:flex;align-items:center;gap:10px}
+.theme-sw{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;flex:none;background:rgba(255,255,255,.55);border:1px solid rgba(26,20,13,.08);color:var(--deep);transition:background .3s,color .3s,border-color .3s}
+.theme-sw:hover{background:rgba(255,140,0,.12);color:#b35f00;border-color:rgba(255,140,0,.3)}
+.theme-sw svg,.msw svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#mmenu .msw{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;padding:10px 18px 10px 12px;border-radius:999px;border:1.5px solid rgba(26,20,13,.35);font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;color:var(--deep)}
+
+/* ===== HERO ===== */
+.hero{min-height:max(100vh,780px);background:var(--o);overflow:hidden;color:var(--deep)}
+.h-bg{position:absolute;inset:0;background:var(--grad)}
+.h-dark{position:absolute;inset:0;background:var(--char);--c1:64%;--c2:44%;clip-path:polygon(var(--c1) 0,100% 0,100% 100%,var(--c2) 100%);overflow:hidden}
+.h-dark img{position:absolute;left:0;top:-8%;width:100%;height:116%;object-fit:cover;opacity:.55}
+.h-dark:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(42,40,41,.2),rgba(42,40,41,.55))}
+.h-copy{position:relative;z-index:3;padding:clamp(150px,19vh,200px) 0 120px var(--pad);width:min(760px,54vw)}
+.h-copy h1{font-size:clamp(46px,6.6vw,104px);line-height:.92;font-weight:800;letter-spacing:-.045em;margin:22px 0 28px;color:var(--deep)}
+.h-copy h1 .ln{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
+.h-copy h1 .ln>span{display:block}
+.h-copy h1 em{font-style:normal;color:#fff}
+.h-copy p{font-size:clamp(15px,1.25vw,18px);line-height:1.7;color:#3b2a16;max-width:500px;margin-bottom:34px}
+.h-copy .pill{color:var(--deep)}
+.h-vis{position:absolute;z-index:3;right:clamp(24px,4vw,70px);top:clamp(140px,17vh,190px);width:min(40vw,560px);height:min(40vw,560px)}
+.ringw{position:absolute;right:6%;top:0;width:75%;aspect-ratio:1}
+.ring{width:100%;height:100%;border-radius:50%;overflow:hidden;border:12px solid rgba(255,255,255,.18);box-shadow:0 40px 80px rgba(0,0,0,.4);position:relative;background:var(--char)}
+.ring img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%;transform:scale(1.12)}
+.kpiw{position:absolute;z-index:4}
+.kpiw.k1{left:-2%;top:62%}.kpiw.k2{right:-4%;top:78%}
+.kpi{background:#fff;border-radius:22px;padding:16px 22px;box-shadow:0 26px 60px rgba(26,20,13,.3)}
+.kpi b{font:800 clamp(26px,2.4vw,34px)/1.1 'Urbanist';color:var(--deep);display:block;letter-spacing:-.02em}
+.kpi span{font-size:12.5px;color:var(--muted);white-space:nowrap}
+.cap{position:absolute;right:var(--pad);bottom:56px;z-index:3;color:#fff;text-align:right;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.cap b{display:block;font:800 22px 'Urbanist';letter-spacing:0;text-transform:none;margin-bottom:4px}
+.scrollcue{position:absolute;left:var(--pad);bottom:34px;z-index:3;display:flex;align-items:center;gap:12px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--deep)}
+.scrollcue i{width:1.5px;height:38px;background:rgba(26,20,13,.25);position:relative;overflow:hidden}
+.scrollcue i:after{content:"";position:absolute;left:0;top:-40%;width:100%;height:40%;background:var(--deep);animation:cue 2s infinite}
+@keyframes cue{to{top:100%}}
+
+/* ===== ANNOUNCEMENT ===== */
+.announce{background:var(--deep);color:#fff;position:relative;z-index:4}
+.announce a{display:flex;align-items:center;gap:22px;padding:16px var(--pad);max-width:1312px;margin:0 auto}
+.announce .athumb{width:68px;height:68px;border-radius:16px;overflow:hidden;flex:none;box-shadow:0 0 0 2px rgba(255,183,125,.25);background:var(--char)}
+.announce .athumb img{width:100%;height:100%;object-fit:cover;object-position:center 25%;transform:scale(1.75);transform-origin:52% 12%}
+.announce .tag{font-size:11px;letter-spacing:.2em;text-transform:uppercase;background:var(--o);color:#fff;padding:6px 12px;border-radius:999px;flex:none;font-weight:600}
+.announce p{font-size:14px;color:#e6dcd4;flex:1;line-height:1.5}
+.announce p b{color:#fff;font-weight:600}
+.announce .more{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--peach);flex:none;display:flex;gap:8px;align-items:center}
+.marq{overflow:hidden;background:var(--o);color:var(--deep);padding:18px 0;position:relative;z-index:4}
+.marq .tr{display:flex;width:max-content;animation:mq 38s linear infinite}
+.marq span{font:800 clamp(20px,2.2vw,30px)/1 'Urbanist';letter-spacing:-.01em;padding:0 22px;display:flex;align-items:center;gap:44px;white-space:nowrap}
+.marq span:after{content:"";width:10px;height:10px;border-radius:50%;background:#fff}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ===== STATS ===== */
+.stats4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.stat{background:#fff;border-radius:26px;padding:28px 26px;box-shadow:0 20px 50px rgba(98,87,79,.08);position:relative;overflow:hidden;transform-style:preserve-3d}
+.stat .ico{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:rgba(255,140,0,.12);margin-bottom:26px}
+.stat .ico img{width:30px;height:30px;object-fit:contain}
+.stat b{display:block;font:800 clamp(40px,4vw,58px)/1 'Urbanist';letter-spacing:-.04em}
+.stat span{display:block;margin-top:10px;font-size:14px;color:var(--muted)}
+.stat:after{content:"";position:absolute;left:26px;right:26px;bottom:0;height:4px;border-radius:4px 4px 0 0;background:var(--gx);transform:scaleX(.18);transform-origin:left;transition:transform .7s var(--ease)}
+.stat:hover:after{transform:scaleX(1)}
+.stats3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.stat3{border-radius:26px;padding:28px 30px;background:var(--char);color:#fff;display:flex;align-items:center;gap:22px}
+.stat3:nth-child(2){background:var(--grad);color:var(--deep)}
+.stat3 b{font:800 clamp(36px,3.4vw,50px)/1 'Urbanist';letter-spacing:-.04em;flex:none}
+.stat3 span{font-size:13px;letter-spacing:.12em;text-transform:uppercase;line-height:1.5;opacity:.85}
+
+/* ===== ENGINE INTRO ===== */
+.eng{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(40px,6vw,90px);align-items:center}
+.eng .pim{aspect-ratio:4/4.3}
+.eng h2{margin:16px 0 22px}
+.eng .lead{margin-bottom:18px}
+.eng .note{display:flex;gap:14px;align-items:flex-start;padding:18px 20px;border-radius:20px;background:var(--ivory);margin:26px 0 30px;font-size:14px;color:var(--brown)}
+.eng .note b{color:var(--deep)}
+.eng .note i{flex:none;width:34px;height:34px;border-radius:12px;background:var(--grad);display:grid;place-items:center;color:#fff;font-style:normal;font-weight:700}
+.flt{position:absolute;z-index:3;background:#fff;border-radius:22px;padding:16px 20px;box-shadow:0 26px 60px rgba(26,20,13,.25)}
+.flt b{display:block;font:800 30px/1.1 'Urbanist';letter-spacing:-.02em}
+.flt span{font-size:12px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.eng .vis{position:relative}
+.eng .flt{right:-18px;bottom:40px}
+
+/* ===== HANDOFFS (pinned) ===== */
+.hof{background:var(--char);color:#fff;overflow:hidden}
+.hof .inner{padding:clamp(80px,10vw,120px) 0}
+.hof.pinned .wrap{width:100%}
+.hof .track{padding-left:calc(max(0px,(100vw - 1312px)/2) + var(--pad))}
+.hof.pinned .inner{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:96px 0 48px}
+.hof.pinned .hd{margin-bottom:36px}
+.hof.pinned .hcard{min-height:min(400px,48vh)}
+.hof .hd p{color:#cbbfb5}
+.hof .track{display:flex;gap:20px;padding:0 var(--pad);width:max-content;will-change:transform}
+.hcard{width:min(400px,80vw);border-radius:28px;padding:30px;background:var(--card);position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:400px;flex:none}
+.hcard:nth-child(3n+2){background:var(--grad);color:var(--deep)}
+.hcard .n{display:flex;justify-content:space-between;align-items:center;font:700 13px 'Poppins';letter-spacing:.18em;color:var(--peach)}
+.hcard .n em{font:900 64px/1 'Urbanist';font-style:normal;color:transparent;-webkit-text-stroke:1.5px rgba(255,183,125,.45);letter-spacing:-.04em}
+.hcard:nth-child(3n+2) .n{color:var(--deep)}.hcard:nth-child(3n+2) .n em{-webkit-text-stroke-color:rgba(26,20,13,.35)}
+.hcard h4{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-family:'Poppins';font-weight:600;margin:22px 0 6px;color:var(--o2)}
+.hcard:nth-child(3n+2) h4{color:var(--deep)}
+.hcard h3{font-size:26px;margin-bottom:14px}
+.hcard p{font-size:14px;line-height:1.7;color:#cbbfb5;flex:1}
+.hcard:nth-child(3n+2) p{color:#3b2a16}
+.hcard .fr{margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:13px;color:#fff}
+.hcard:nth-child(3n+2) .fr{border-color:rgba(26,20,13,.18);color:var(--deep)}
+.hcard .fr b{color:var(--peach);font-weight:600}.hcard:nth-child(3n+2) .fr b{color:#fff}
+.hcard.end{background:transparent;border:1.5px dashed rgba(255,183,125,.35);justify-content:center;gap:20px}
+.hcard.end h3{font-size:30px}
+.hprog{margin:36px var(--pad) 0;height:2px;background:rgba(255,255,255,.1);border-radius:2px;overflow:hidden}
+.hprog i{display:block;height:100%;background:var(--gx);transform-origin:left;transform:scaleX(0)}
+
+/* ===== BANDS ===== */
+.band{position:relative;height:clamp(420px,70vh,640px);overflow:hidden;color:#fff;display:flex;align-items:center}
+.band .bimg{position:absolute;left:0;top:-15%;width:100%;height:130%;object-fit:cover}
+.band:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(26,20,13,.88) 0%,rgba(26,20,13,.55) 55%,rgba(26,20,13,.35) 100%)}
+.band .wrap{width:100%}
+.band blockquote{font:800 clamp(40px,6.4vw,96px)/.98 'Urbanist';letter-spacing:-.045em;max-width:1000px}
+.band blockquote em{font-style:normal}
+.band cite{display:block;margin-top:26px;font-style:normal;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--peach)}
+
+/* ===== LADDER ===== */
+.ladder{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:end}
+.rung{border-radius:30px;padding:34px 30px;position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:420px;transform-style:preserve-3d}
+.rung.r1{background:var(--sand);min-height:400px}
+.rung.r2{background:var(--char);color:#fff;min-height:460px}
+.rung.r3{background:var(--grad);min-height:520px}
+.rung .em{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:#fff;color:var(--o);box-shadow:0 12px 30px rgba(98,87,79,.12)}
+.rung .em svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.rung.r2 .em{background:rgba(255,140,0,.14);box-shadow:none}
+.ficon{display:inline-block;width:17px;height:17px;vertical-align:-3px;margin-right:6px;fill:none;stroke:var(--o);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.rung small{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--o);margin-top:22px}
+.rung.r2 small{color:var(--peach)}.rung.r3 small{color:var(--deep)}
+.rung h3{font-size:clamp(28px,2.8vw,40px);margin:8px 0 14px}
+.rung p{font-size:14.5px;line-height:1.7;color:var(--muted)}
+.rung.r2 p{color:#cbbfb5}.rung.r3 p{color:#3b2a16}
+.rung ul{list-style:none;margin-top:14px}
+.rung li{font-size:14px;padding:8px 0;border-top:1px solid rgba(26,20,13,.15)}
+.rung .bill{margin-top:auto;padding-top:22px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;opacity:.75}
+.rung a.more{margin-top:18px;display:inline-flex;gap:10px;align-items:center;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+.rung .lvl{position:absolute;right:24px;top:22px;font:900 90px/1 'Urbanist';color:transparent;-webkit-text-stroke:1.5px rgba(26,20,13,.12);letter-spacing:-.05em}
+.rung.r2 .lvl{-webkit-text-stroke-color:rgba(255,183,125,.18)}
+
+/* ===== ZIGZAG ===== */
+.zz{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,5vw,72px);align-items:center}
+.zz .pim{aspect-ratio:1.28}
+.zz h2{margin:14px 0 18px;font-size:clamp(32px,3.8vw,54px)}
+.zz .lead{margin-bottom:22px}
+.zz .tags{margin-bottom:28px}
+.zz.rev .pim{order:2}
+.quote-x{font:700 clamp(20px,1.9vw,26px)/1.35 'Urbanist';letter-spacing:-.01em;padding-left:22px;border-left:3px solid var(--o);margin:0 0 26px;color:var(--deep)}
+
+.pains{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pain{border-radius:28px;padding:30px;background:#fff;position:relative;overflow:hidden;transform-style:preserve-3d}
+.pain .x{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--o);display:grid;place-items:center;color:var(--o);font-weight:600;margin-bottom:22px}
+.pain h3{font-size:24px;margin-bottom:10px}
+.pain p{font-size:14.5px;color:var(--muted);line-height:1.7}
+.sub-hd{display:flex;gap:30px;align-items:flex-end;justify-content:space-between;margin:clamp(70px,8vw,110px) 0 34px;flex-wrap:wrap}
+.sub-hd h3{font-size:clamp(28px,3.2vw,44px);letter-spacing:-.035em;margin-top:12px}
+.sub-hd p{max-width:420px;color:var(--muted);font-size:15px}
+.fw{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.fwc{border-radius:28px;padding:30px;background:var(--char);color:#fff}
+.fwc:nth-child(2){background:var(--grad);color:var(--deep)}
+.fwc .n{font:800 15px 'Urbanist';letter-spacing:.12em;color:var(--peach)}
+.fwc:nth-child(2) .n{color:var(--deep)}
+.fwc h4{font-size:26px;font-weight:800;margin:14px 0 10px;letter-spacing:-.02em}
+.fwc p{font-size:14px;line-height:1.7;color:#cbbfb5}.fwc:nth-child(2) p{color:#3b2a16}
+.results{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.res{background:#fff;border-radius:26px;padding:26px;box-shadow:0 20px 50px rgba(98,87,79,.08)}
+.res b{display:block;font:800 clamp(38px,3.6vw,52px)/1 'Urbanist';letter-spacing:-.04em}
+.res b.g{background:var(--gx);-webkit-background-clip:text;background-clip:text;color:transparent}
+.res strong{display:block;margin-top:14px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+.res span{font-size:13px;color:var(--muted)}
+.inv{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:30px;padding:28px 32px;border-radius:28px;background:var(--char);color:#fff}
+.inv p{font:700 clamp(20px,2vw,26px)/1.3 'Urbanist';color:#fff}
+.inv p span{color:var(--peach)}
+
+/* on-site */
+.mods{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.mod{border-radius:28px;padding:30px;background:var(--ivory);transform-style:preserve-3d}
+.mod .ic{font:900 50px/1 'Urbanist';color:transparent;-webkit-text-stroke:1.5px var(--o);margin-bottom:18px}
+.mod h3{font-size:24px;margin-bottom:14px}
+.mod li{list-style:none;font-size:14px;color:var(--brown);padding:10px 0;border-top:1px solid rgba(26,20,13,.08);display:flex;gap:10px}
+.mod li:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--o);flex:none;margin-top:7px}
+.adv{margin-top:clamp(60px,7vw,90px);border-radius:32px;overflow:hidden;background:var(--char);color:#fff;display:grid;grid-template-columns:.9fr 1.1fr}
+.adv .pim{border-radius:0;min-height:100%}
+.adv .inr{padding:clamp(30px,4vw,56px)}
+.adv h3{font-size:clamp(30px,3.2vw,46px);letter-spacing:-.035em;margin:14px 0 12px}
+.adv .inr>p{color:#cbbfb5;font-size:15px;max-width:520px;margin-bottom:26px}
+.adv dl,.adv dd{margin:0}
+.adv dl div{padding:18px 0;border-top:1px solid rgba(255,255,255,.1)}
+.adv dt{font:800 20px 'Urbanist';color:#fff;margin-bottom:4px}
+.adv dd{font-size:14px;color:#cbbfb5}
+.adv .btn{margin-top:22px}
+
+/* servicetitan */
+.st{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,5vw,72px);align-items:start}
+.st>div,.eng>div,.zz>div,.fdr>div,.fnd>div,.faq>div{min-width:0}
+.st h2 span{color:var(--o)}
+.fric{margin:26px 0 30px;list-style:none}
+.fric li{display:flex;gap:12px;align-items:center;padding:12px 0;border-top:1px solid rgba(26,20,13,.1);font-size:15px;color:var(--brown)}
+.fric li:before{content:"\00D7";width:28px;height:28px;flex:none;border-radius:50%;background:rgba(26,20,13,.08);display:grid;place-items:center;font-size:17px;line-height:1;color:var(--deep)}
+.benefits{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.bn{background:#fff;border-radius:24px;padding:24px}
+.bn h4{font-size:19px;font-weight:800;letter-spacing:-.01em;margin-bottom:8px}
+.bn p{font-size:13.5px;color:var(--muted);line-height:1.65}
+.bn i{display:block;width:34px;height:4px;border-radius:4px;background:var(--gx);margin-bottom:16px}
+.session{margin-top:22px;border-radius:28px;background:var(--char);color:#fff;padding:30px}
+.session .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:22px;gap:10px;flex-wrap:wrap}
+.session .top small{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--peach)}
+.session .top b{font:800 22px 'Urbanist'}
+.sbar{display:flex;gap:6px;height:16px;border-radius:999px;overflow:hidden}
+.sbar i{display:block;height:100%;border-radius:999px;transform-origin:left;transition:transform 1.3s var(--ease)}
+.sbar i:nth-child(1){flex:25;background:var(--peach)}.sbar i:nth-child(2){flex:35;background:var(--o2);transition-delay:.25s}.sbar i:nth-child(3){flex:30;background:var(--o);transition-delay:.5s}
+html.js .sbar:not(.in) i{transform:scaleX(0)}
+.slegend{display:grid;grid-template-columns:25fr 35fr 30fr;gap:6px;margin-top:18px}
+.slegend b{font:800 28px/1 'Urbanist';display:block;letter-spacing:-.02em}
+.slegend strong{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--peach);margin:8px 0 6px;font-weight:600}
+.slegend p{font-size:12.5px;color:#cbbfb5;line-height:1.55;padding-right:8px}
+.session .foot{margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.1);font-size:13px;color:#ddd0c5}
+.topics{margin-top:22px}
+
+/* keynotes */
+.keys{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.key{border-radius:28px;padding:32px;background:var(--card);position:relative;overflow:hidden;min-height:340px;transform-style:preserve-3d}
+.key:nth-child(2){background:var(--grad);color:var(--deep)}
+.key .n{font:800 15px 'Urbanist';letter-spacing:.12em;color:var(--peach)}.key:nth-child(2) .n{color:var(--deep)}
+.key h3{font-size:clamp(26px,2.4vw,32px);margin:14px 0 12px}
+.key p{font-size:14px;line-height:1.7;color:#cbbfb5}.key:nth-child(2) p{color:#3b2a16}
+.key ul{list-style:none;margin-top:18px;font-size:13.5px}.key li{padding:9px 0;border-top:1px solid rgba(255,255,255,.1)}.key:nth-child(2) li{border-color:rgba(26,20,13,.15)}
+.events{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;align-items:center}
+.events span{border:1.5px solid rgba(255,183,125,.35);border-radius:999px;padding:10px 18px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#f0e4da}
+.events .lbl{border:0;padding:0 8px 0 0;color:var(--peach)}
+.kfoot{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:30px;flex-wrap:wrap}
+.kfoot p{max-width:620px;font-size:15px}
+
+/* founder */
+.fdr{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,6vw,90px);align-items:center}
+.arch{position:relative;aspect-ratio:4/5;border-radius:999px 999px 30px 30px;overflow:hidden;background:var(--char)}
+.fdr .vis:before{content:"";position:absolute;left:8%;right:8%;bottom:-20px;height:60%;border-radius:40px;background:rgba(26,20,13,.18);filter:blur(40px);z-index:-1}
+.arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.arch:after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 10px rgba(255,255,255,.25)}
+.fdr .vis{position:relative}
+.fdr .flt.a{left:-24px;bottom:18%}
+.fdr .flt.b{right:-18px;top:16%}
+.fdr h2{margin:14px 0 22px}
+.fdr blockquote{font:600 clamp(20px,1.8vw,24px)/1.5 'Urbanist';color:var(--deep);padding:24px 28px;border-radius:24px;background:#fff;box-shadow:0 20px 50px rgba(98,87,79,.08);position:relative;margin-bottom:22px}
+.fdr blockquote:before{content:"“";position:absolute;right:24px;top:-6px;font:900 90px/1 'Urbanist';color:var(--o);opacity:.35}
+.fdr .story{font-size:15px;color:var(--muted);line-height:1.8;margin-bottom:26px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.badges span{display:flex;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;background:var(--char);color:#fff;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.badges span:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--o)}
+
+/* summit */
+.sbanner{border-radius:30px;overflow:hidden;display:grid;grid-template-columns:1.2fr 1fr;background:var(--card)}
+.sbanner .pim{border-radius:0;min-height:0;aspect-ratio:1200/630;align-self:center}
+.sbanner .inr{padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;justify-content:center}
+.sbanner small{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--peach)}
+.sbanner h3{font-size:clamp(28px,3vw,42px);margin:12px 0 14px;letter-spacing:-.03em}
+.sbanner p{font-size:15px;line-height:1.7;margin-bottom:24px}
+.ideas{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.idea{border-radius:28px;padding:30px;background:var(--card)}
+.idea:nth-child(2){background:var(--grad);color:var(--deep)}
+.idea small{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--peach);font-weight:500}
+.idea:nth-child(2) small{color:var(--deep)}
+.idea h4{font-size:24px;font-weight:800;margin:12px 0 10px;letter-spacing:-.02em;line-height:1.1}
+.idea p{font-size:14px;line-height:1.7}
+.idea:nth-child(2) p{color:#3b2a16}
+.speakers{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:18px;margin-top:18px}
+.spk{border-radius:28px;padding:26px;background:var(--card);display:flex;gap:20px;align-items:flex-start}
+.spk .av{width:84px;height:84px;border-radius:50%;overflow:hidden;flex:none;border:4px solid rgba(255,183,125,.35);position:relative;background:var(--grad);display:grid;place-items:center;font:800 28px 'Urbanist';color:var(--deep)}
+.spk .av img{width:100%;height:100%;object-fit:cover;object-position:center 22%;transform:scale(1.15)}
+.spk small{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--peach)}
+.spk h4{font-size:22px;font-weight:800;margin:4px 0 8px}
+.spk p{font-size:13.5px;line-height:1.65}
+.spk-photo{min-height:220px}
+.sgal-hd{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin:clamp(56px,6vw,84px) 0 26px}
+.sgal-hd h3{font-size:clamp(28px,3.2vw,44px);letter-spacing:-.035em;margin-top:12px}
+.sgal-hd p{max-width:420px;font-size:15px}
+.sgal{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(6,1fr);grid-template-areas:"a b b c" "a b b c" "a d s c" "f d s g" "f d h g" "f d h g";gap:14px;aspect-ratio:1.36;margin-bottom:18px}
+.sgal .pim{border-radius:22px;min-height:0;box-shadow:0 24px 60px rgba(0,0,0,.25)}
+.sgal .pim:after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);pointer-events:none}
+.sgal .ga{grid-area:a}.sgal .gb{grid-area:b}.sgal .gc{grid-area:c}.sgal .gd{grid-area:d}.sgal .gs{grid-area:s}.sgal .gf{grid-area:f}.sgal .gg{grid-area:g}.sgal .gh{grid-area:h}
+.thanks{margin-top:18px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:26px 30px;border-radius:28px;border:1.5px solid rgba(255,183,125,.2)}
+.thanks p{max-width:760px;font-size:14.5px}
+.thanks b{color:#fff;font-family:'Urbanist';font-size:20px;display:block;margin-bottom:4px}
+
+/* foundry */
+.fnd{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(40px,5vw,72px);align-items:center}
+.fnd .pim{aspect-ratio:1/1.05}
+.fnd h2{margin:14px 0 18px}
+.fnd h2 small{display:block;font-size:.42em;letter-spacing:-.01em;color:var(--brown);font-weight:700;margin-top:10px}
+.tools{margin:28px 0 30px}
+.tool{display:grid;grid-template-columns:52px 1fr;gap:18px;padding:20px 0;border-top:1px solid rgba(26,20,13,.1)}
+.tool i{width:52px;height:52px;border-radius:16px;background:var(--grad);display:grid;place-items:center;font:800 18px 'Urbanist';font-style:normal;color:var(--deep)}
+.tool h4{font-size:21px;font-weight:800;margin-bottom:4px;letter-spacing:-.01em}
+.tool p{font-size:14px;color:var(--muted);line-height:1.65}
+.fnd .free{position:absolute;left:22px;top:22px;z-index:3;background:#fff;border-radius:999px;padding:9px 16px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--deep)}
+
+/* testimonials */
+.rmarq{overflow:hidden;margin:0 calc(-1 * var(--pad));padding:10px 0 30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.rmarq .tr{display:flex;gap:20px;width:max-content;animation:mq 46s linear infinite;padding-left:20px}
+.rmarq:hover .tr{animation-play-state:paused}
+.rcard{width:clamp(260px,26vw,340px);flex:none;background:#fff;border-radius:26px;padding:12px;box-shadow:0 20px 50px rgba(98,87,79,.12);transition:transform .4s var(--ease)}
+.rcard:hover{transform:translateY(-6px) rotate(-1deg)}
+.rcard img{width:100%;aspect-ratio:2/1;object-fit:contain;border-radius:16px}
+
+/* faq */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,6vw,90px);align-items:start}
+.faq .side{position:sticky;top:130px}
+.faq .side h2{margin:14px 0 18px}
+.acc details{border-top:1px solid rgba(26,20,13,.12)}
+.acc details:last-child{border-bottom:1px solid rgba(26,20,13,.12)}
+.acc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;font:700 clamp(19px,1.7vw,23px)/1.3 'Urbanist';letter-spacing:-.01em}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary i{width:42px;height:42px;flex:none;border-radius:50%;background:var(--sand);position:relative;transition:background .35s,transform .45s var(--ease)}
+.acc summary i:before,.acc summary i:after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--deep);transition:transform .45s var(--ease),background .3s}
+.acc summary i:after{transform:rotate(90deg)}
+.acc details[open] summary i{background:var(--o);transform:rotate(180deg)}
+.acc details[open] summary i:before,.acc details[open] summary i:after{background:#fff}
+.acc details[open] summary i:after{transform:rotate(0)}
+.acc summary:hover{color:#b35f00}
+.acc .ans{padding:0 60px 28px 0;font-size:15px;color:var(--muted);line-height:1.75}
+.acc details[open] .ans{animation:ansIn .6s var(--ease)}
+@keyframes ansIn{from{opacity:0;transform:translateY(-8px)}}
+.acc .ans p+p,.acc .ans p+ul,.acc .ans ul+p{margin-top:12px}
+.acc .ans ul{padding-left:18px}
+.acc .ans li{margin:4px 0}
+.acc .ans b{color:var(--deep);font-weight:600}
+.acc .prog{display:grid;gap:10px;margin-top:12px}
+.acc .prog div{padding:14px 16px;border-radius:16px;background:var(--ivory)}
+.acc .prog a{color:#b35f00;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;margin-left:6px}
+
+/* final cta */
+.cta{background:var(--grad);overflow:hidden;color:var(--deep)}
+.cta .h-dark{--c1:72%;--c2:58%}
+.cta .wrap{padding-top:clamp(100px,12vw,160px);padding-bottom:clamp(100px,12vw,160px)}
+.cta h2{font-size:clamp(46px,8vw,124px);line-height:.9;letter-spacing:-.05em;max-width:900px}
+.cta h2 em{font-style:normal;color:#fff}
+.cta p{font-size:clamp(16px,1.4vw,19px);max-width:520px;margin:28px 0 12px;color:#3b2a16}
+.cta .seats{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;margin-bottom:34px;display:flex;align-items:center;gap:10px}
+.cta .seats:before{content:"";width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 0 0 0 rgba(255,255,255,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+
+/* footer */
+footer{background:var(--deep);color:#e6dcd4;padding:clamp(70px,8vw,100px) 0 34px;overflow:hidden;position:relative}
+.ftop{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px}
+.flogo{width:min(320px,80%);height:auto}
+footer h5{font:600 12px 'Poppins';letter-spacing:.18em;text-transform:uppercase;color:var(--peach);margin-bottom:18px}
+footer ul{list-style:none}
+footer li{padding:6px 0;font-size:14.5px}
+footer li a{transition:color .3s}
+footer li a:hover{color:var(--o)}
+footer .tagl{margin-top:20px;font-size:14px;color:#b8aca2;max-width:340px}
+.fbot{margin-top:60px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:#a2968c}
+.fbot a:hover{color:var(--o)}
+footer .bgword{bottom:-0.18em;-webkit-text-stroke:1.5px rgba(255,183,125,.07)}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width:1180px){
+ .nav ul{display:none}
+ .nav .btn,.nav-r{display:none}
+ .burger{display:block}
+}
+@media (min-width:1181px){#mmenu{display:none}}
+@media (max-width:1100px){
+ .stats4,.results{grid-template-columns:1fr 1fr}
+ .ftop{grid-template-columns:1fr 1fr}
+ .speakers{grid-template-columns:1fr 1fr}.spk-photo{grid-column:1/-1;min-height:260px}
+}
+@media (max-width:1023px){
+ .hero{display:grid;grid-template-columns:100%;min-height:0;background:var(--char)}
+ .h-bg{position:relative;grid-row:1;grid-column:1;inset:auto}
+ .h-copy{grid-row:1;grid-column:1;width:100%;padding:130px var(--pad) 90px}
+ .h-copy p{max-width:560px}
+ .h-dark{margin-top:-2px;position:relative;grid-row:2;grid-column:1;inset:auto;--c1:0%;--c2:0%;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)!important;min-height:560px}
+ .hero:after{content:"";position:absolute;left:0;right:0;z-index:2;pointer-events:none}
+ .h-sep{display:block!important}
+ .h-vis{position:relative;grid-row:2;grid-column:1;right:auto;top:auto;width:min(440px,88vw);height:min(440px,88vw);margin:70px auto 120px;align-self:start}
+ .ringw{right:auto;left:12%;width:76%}
+ .kpiw.k1{left:-2%;top:64%}.kpiw.k2{right:-2%;top:84%}
+ .cap{grid-row:2;grid-column:1;position:relative;right:auto;bottom:auto;align-self:end;text-align:center;padding:0 20px 36px}
+ .scrollcue{display:none}
+ .eng,.zz,.st,.fdr,.fnd,.faq,.sbanner,.adv{grid-template-columns:1fr}
+ .zz.rev .pim{order:0}
+ .eng .flt{right:14px}
+ .faq .side{position:static}
+ .ladder{grid-template-columns:1fr}
+ .rung,.rung.r1,.rung.r2,.rung.r3{min-height:0}
+ .rung .bill{margin-top:22px}
+ .keys,.pains,.fw,.mods,.ideas{grid-template-columns:1fr}
+ .stats3{grid-template-columns:1fr}
+ .adv .pim{min-height:300px}
+ .fdr .vis{max-width:460px;margin:0 auto;width:100%}
+ .fdr .flt.a{left:-8px}.fdr .flt.b{right:-8px}
+ .cta .h-dark{display:none}
+ .hof .track{flex-direction:column;width:auto;transform:none!important}
+ .hcard{width:100%;min-height:0}
+ .hcard.end{display:none}
+ .hprog{display:none}
+}
+@media (max-width:900px){.announce a{display:grid;grid-template-columns:60px 1fr;column-gap:16px;row-gap:8px;align-items:center}.announce .athumb{grid-column:1;grid-row:1/4;width:60px;height:60px;align-self:center}.announce .tag{grid-column:2;justify-self:start}.announce p,.announce .more{grid-column:2}}
+.h-sep{display:none;position:absolute;left:0;right:0;top:-1px;height:60px;background:var(--o);clip-path:polygon(0 0,100% 0,0 100%);z-index:2}
+@media (max-width:640px){
+ .nav{margin:12px 12px 0;padding:10px 12px 10px 16px;border-radius:20px}
+ .nav .logo{height:40px}
+ .stats4,.results,.benefits,.ftop,.speakers{grid-template-columns:1fr}
+
+ .slegend{grid-template-columns:1fr;gap:0}
+ .slegend>div{display:grid;grid-template-columns:64px 1fr;column-gap:14px;padding:12px 0;border-top:1px solid rgba(255,255,255,.08)}
+ .slegend>div b{grid-row:1/3}
+ .slegend strong{margin:2px 0 4px}
+ .announce .more{width:100%}
+ .kpi{padding:12px 16px;border-radius:18px}
+ .kpi span{font-size:11px}
+ .slegend b{font-size:22px}
+ .slegend p{font-size:11.5px}
+ .acc .ans{padding-right:0}
+ .pain,.fwc,.mod,.key,.idea{padding:26px 22px}
+ .spk{flex-direction:column}
+ .sgal{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-template-areas:none;grid-auto-flow:dense;aspect-ratio:auto;gap:10px}
+ .sgal .pim{grid-area:auto!important;aspect-ratio:3/4;border-radius:18px}
+ .sgal .pim.wide{grid-column:1/-1!important;aspect-ratio:3/2}
+ .h-copy h1{font-size:clamp(42px,12.4vw,60px)}
+ .inv{padding:24px 22px}
+ .btn{padding:14px 16px 14px 22px;font-size:14px}
+ .fdr .flt{padding:12px 16px}.fdr .flt b{font-size:24px}
+}
+</style>
+<style id="theme-dark">
+/* ===== DARK THEME OVERRIDES (colour only) ===== */
+:root{--ivory:#181513;--sand:#1E1A17;--muted:#BDB2A9;--brown:#C9BCB1;--card:#221E1B;
+--bg:#100E0C;--s1:#12100E;--s2:#181513;--s3:#1E1A17;--sx:#0C0A09;--c1:#221E1B;--c2:#26211E;--hd:#F5F5F5;--tx:#BDB2A9;--ln:rgba(255,255,255,.08);--bd:rgba(255,255,255,.06);--pill:#2E2824;--pilltx:#E7DDD5}
+body{background:var(--bg);color:var(--hd)}
+.white{background:var(--s1)}.ivory{background:var(--s2)}.sand{background:var(--s3)}
+.dark,.hof{background:var(--sx)}
+.dark p,.hof .hd p{color:var(--tx)}
+.bgword,.dark .bgword,footer .bgword{-webkit-text-stroke:1.5px rgba(255,255,255,.05)}
+.pill{color:var(--o)}.dark .pill{color:var(--tan)}
+
+/* buttons on dark surfaces */
+.sec .btn.ghost{color:var(--hd)}
+.sec .btn.dk{background:#F2EAE3;color:var(--deep)}
+.sec .btn.dk .ar{background:rgba(26,20,13,.1)}
+.sec .btn.dk:hover{box-shadow:0 14px 34px rgba(0,0,0,.45)}
+
+/* tags / pills */
+.tags span,.sand .tags span,.dark .tags span{background:var(--pill);color:var(--pilltx)}
+
+/* loader */
+#loader .plate{background:none;box-shadow:none}
+
+/* header glass */
+.nav{background:rgba(20,17,15,.62);border:1px solid rgba(255,255,255,.08);box-shadow:0 30px 70px rgba(0,0,0,.35)}
+.navwrap.scrolled .nav{background:rgba(20,17,15,.86);box-shadow:0 22px 60px rgba(0,0,0,.5)}
+.nav ul a{color:#F0E8E1}
+.nav ul a:hover{background:rgba(255,140,0,.16);color:var(--o2)}
+.theme-sw{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.1);color:#F0E8E1}
+.theme-sw:hover{background:rgba(255,140,0,.16);color:var(--o2);border-color:rgba(255,140,0,.35)}
+.burger{background:#2E2824}
+
+/* hero: orange panel + photo unchanged; floating KPI cards */
+.kpi{background:var(--c1);border:1px solid var(--bd);box-shadow:0 26px 60px rgba(0,0,0,.5)}
+.kpi b{color:var(--hd)}.kpi span{color:var(--tx)}
+
+/* announcement */
+.announce{background:#0C0A09;border-bottom:1px solid rgba(255,255,255,.05)}
+
+/* cards & panels (formerly white / ivory) */
+.stat,.res,.pain,.bn,.flt{background:var(--c1);border:1px solid var(--bd);box-shadow:0 22px 50px rgba(0,0,0,.35)}
+.flt span,.stat span,.res span{color:var(--tx)}
+.eng .note{background:var(--c2);border:1px solid var(--bd);color:var(--tx)}
+.eng .note b{color:var(--hd)}
+.mod{background:var(--c2);border:1px solid var(--bd)}
+.mod li{border-top-color:var(--ln)}
+.stat3,.fwc,.inv,.session,.badges span{border:1px solid var(--bd)}
+.stat3:nth-child(2),.fwc:nth-child(2){border-color:transparent}
+.quote-x{color:var(--hd)}
+
+/* ladder */
+.rung.r1{background:var(--c2);border:1px solid var(--bd)}
+.rung.r1 li{border-top-color:var(--ln)}
+.rung.r1 .lvl{-webkit-text-stroke-color:rgba(255,255,255,.08)}
+.rung.r2{background:#2A2522;border:1px solid var(--bd)}
+.rung .em{background:var(--pill);box-shadow:none}
+.rung.r3 .em{background:#fff;box-shadow:0 12px 30px rgba(98,50,0,.18)}
+.rung.r3{color:var(--deep)}
+.rung.r3 li{border-top-color:rgba(26,20,13,.15)}
+
+/* servicetitan lab */
+.fric li{border-top-color:var(--ln);color:var(--brown)}
+.fric li:before{background:rgba(255,255,255,.08);color:var(--hd)}
+
+/* keynotes / summit cards */
+.key:not(:nth-child(2)),.idea:not(:nth-child(2)),.spk{border:1px solid var(--bd)}
+.hcard:not(:nth-child(3n+2)):not(.end){border:1px solid var(--bd)}
+.sbanner{border:1px solid var(--bd)}
+
+/* founder */
+.fdr blockquote{background:var(--c1);color:var(--hd);border:1px solid var(--bd);box-shadow:0 22px 50px rgba(0,0,0,.35)}
+.fdr .vis:before{background:rgba(0,0,0,.5)}
+
+/* foundry */
+.tool{border-top-color:var(--ln)}
+.fnd .free{background:#14110F;color:#F0E8E1;border:1px solid rgba(255,255,255,.1)}
+
+/* reviews: white review images on dark */
+.rcard{box-shadow:0 22px 50px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.08)}
+
+/* faq */
+.acc details{border-top-color:var(--ln)}
+.acc details:last-child{border-bottom-color:var(--ln)}
+.acc summary{color:var(--hd)}
+.acc summary:hover{color:var(--o2)}
+.acc summary i{background:var(--pill)}
+.acc summary i:before,.acc summary i:after{background:var(--hd)}
+.acc .ans b{color:var(--hd)}
+.acc .prog div{background:var(--c1);border:1px solid var(--bd)}
+.acc .prog a{color:var(--o2)}
+
+/* footer */
+footer{background:#0C0A09;border-top:1px solid rgba(255,255,255,.05)}
+.fbot{border-top-color:var(--ln)}
+
+/* dividers on mobile session legend */
+@media (max-width:640px){.slegend>div{border-top-color:var(--ln)}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+
+<!-- LOADER -->
+<div id="loader" aria-hidden="true">
+  <div class="lp lp1"></div><div class="lp lp2"></div>
+  <div class="lc">
+    <div class="plate"><img src="../shared/img/logo.png" alt="" width="1000" height="400"></div>
+    <div class="meter"><div class="track"><i></i></div><div class="row"><span>Engineering profit</span><b class="cnt">0%</b></div></div>
+  </div>
+</div>
+
+<!-- NAV -->
+<header class="navwrap" id="navwrap">
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="#top" aria-label="Titan Profit Labs home"><img class="logo" src="../shared/img/logo.png" alt="Titan Profit Labs" width="115" height="46"></a>
+    <ul>
+      <li><a href="#engine">Engine</a></li>
+      <li><a href="#coaching">Coaching</a></li>
+      <li><a href="#onsite">On-Site</a></li>
+      <li><a href="#speaking">Speaking</a></li>
+      <li><a href="#foundry">Foundry</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-r">
+      <a class="theme-sw" href="index.html" title="Light version" aria-label="Switch to the light version"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg></a>
+      <a class="btn mag" href="https://links.titanprofitlabs.com/widget/booking/p13N20k1dTX2A7lWzwgS" target="_blank" rel="noopener">Book a Revenue Audit <span class="ar">→</span></a>
+    </div>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mmenu"><i></i><i></i><i></i></button>
+  </nav>
+</header>
+<div id="mmenu" aria-hidden="true">
+  <ul>
+    <li><a href="#engine"><small>01</small>Engine</a></li>
+    <li><a href="#coaching"><small>02</small>Coaching</a></li>
+    <li><a href="#onsite"><small>03</small>On-Site</a></li>
+    <li><a href="#speaking"><small>04</small>Speaking</a></li>
+    <li><a href="#foundry"><small>05</small>Foundry</a></li>
+    <li><a href="#faq"><small>06</small>FAQ</a></li>
+  </ul>
+  <div class="mfoot">
+    <a class="btn dk" href="https://links.titanprofitlabs.com/widget/booking/p13N20k1dTX2A7lWzwgS" target="_blank" rel="noopener" style="align-self:flex-start">Book a Revenue Audit <span class="ar">→</span></a>
+    <a class="msw" href="index.html" title="Light version"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>Light version</a>
+    <p><a href="tel:+17786555066">+1-778-655-5066</a> · <a href="mailto:go@titanprofitlabs.com">go@titanprofitlabs.com</a></p>
+  </div>
+</div>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="h-bg"></div>
+  <div class="h-dark" id="hdark"><img src="../shared/img/workshop-team.jpg" alt="" class="h-photo"><span class="h-sep"></span></div>
+  <div class="h-copy">
+    <span class="pill hp">Precision engineering</span>
+    <h1 aria-label="The engineering of profit for the trades."><span class="ln"><span>The engineering</span></span><span class="ln"><span>of <em>profit</em> for the</span></span><span class="ln"><span>trades.</span></span></h1>
+    <p class="hp">Titan Profit Labs engineers the systems that turn busy shops into profitable machines. Stop operating on gut feeling—start operating on logic.</p>
+    <div class="btns hp">
+      <a class="btn dk mag" href="https://links.titanprofitlabs.com/widget/booking/p13N20k1dTX2A7lWzwgS" target="_blank" rel="noopener">Book a Revenue Audit <span class="ar">→</span></a>
+      <a class="btn ghost mag" href="#engine">Watch the Demo</a>
+    </div>
+  </div>
+  <div class="h-vis" id="hvis">
+    <div class="ringw" data-depth="-90"><div class="ring" data-m="14"><img src="../shared/img/reed-gary.webp" alt="Reed Gary, founder of Titan Profit Labs"></div></div>
+    <div class="kpiw k1" data-depth="-170"><div class="kpi" data-m="28"><b>30.2%</b><span>Revenue per lead increase</span></div></div>
+    <div class="kpiw k2" data-depth="-40"><div class="kpi" data-m="-20"><b>200%</b><span>Options per opportunity</span></div></div>
+  </div>
+  <div class="cap hp2"><b>Reed Gary, Founder</b>Built in the trades · 120+ team members scaled</div>
+  <div class="scrollcue hp2"><i></i>Scroll</div>
+</section>
+
+<!-- ANNOUNCEMENT -->
+<div class="announce">
+  <a href="https://titanprofitlabs.com/lead" target="_blank" rel="noopener">
+    <span class="tag">Announcement</span>
+    <span class="athumb"><img src="../shared/img/summit/summit-03.jpg" alt="Speaker at the podium at the Titan Leadership Summit" width="68" height="68" loading="lazy"></span>
+    <p><b>Titan Leadership Summit · November 5, 2026.</b> Thank you for making the day what it was, on Vancouver Island.</p>
+    <span class="more">Click for more details →</span>
+  </a>
+</div>
+<div class="marq" aria-label="Trades served"><div class="tr">
+  <span>HVAC</span><span>Plumbing</span><span>Electrical</span><span>Garage Doors</span><span>Pools &amp; Spas</span><span>Roofing</span><span>Solar</span><span>Landscaping</span>
+  <span aria-hidden="true">HVAC</span><span aria-hidden="true">Plumbing</span><span aria-hidden="true">Electrical</span><span aria-hidden="true">Garage Doors</span><span aria-hidden="true">Pools &amp; Spas</span><span aria-hidden="true">Roofing</span><span aria-hidden="true">Solar</span><span aria-hidden="true">Landscaping</span>
+</div></div>
+
+<!-- STATS -->
+<section class="sec ivory" id="results">
+  <div class="bgword" data-drift style="top:40px">PROFIT</div>
+  <div class="wrap">
+    <div class="hd">
+      <div><span class="pill rv">Zero theory. Pure performance.</span><h2 class="rv" style="--d:.08s">Numbers from the <span class="ul">real world.</span></h2></div>
+      <p class="lead rv" style="--d:.16s">Most members start to see improvements in confidence in pricing, consistency in the field, average ticket size and overall control of their operations.</p>
+    </div>
+    <div class="stats4">
+      <div class="stat rv tilt"><div class="ico"><img src="../shared/img/icon-bars.png" alt=""></div><b class="cu" data-to="24.8" data-dec="1" data-suf="%">24.8%</b><span>Avg. Ticket Increase</span></div>
+      <div class="stat rv tilt" style="--d:.08s"><div class="ico"><img src="../shared/img/icon-calls.png" alt=""></div><b class="cu" data-to="17.6" data-dec="1" data-suf="%">17.6%</b><span>Avg. Call Booking Increase</span></div>
+      <div class="stat rv tilt" style="--d:.16s"><div class="ico"><img src="../shared/img/icon-gauge.png" alt=""></div><b class="cu" data-to="200" data-suf="%">200%</b><span>Options per Opportunity</span></div>
+      <div class="stat rv tilt" style="--d:.24s"><div class="ico"><img src="../shared/img/icon-money.png" alt=""></div><b class="cu" data-to="30.2" data-dec="1" data-suf="%">30.2%</b><span>Rev. per Lead Increase</span></div>
+    </div>
+    <div class="stats3">
+      <div class="stat3 rv"><b class="cu" data-to="120" data-suf="+">120+</b><span>Team members scaled</span></div>
+      <div class="stat3 rv" style="--d:.08s"><b class="cu" data-to="2.5" data-dec="1" data-pre="$" data-suf="M+">$2.5M+</b><span>Monthly performance benchmarks</span></div>
+      <div class="stat3 rv" style="--d:.16s"><b class="cu" data-to="20" data-suf="+">20+</b><span>Years industry experience</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ENGINE -->
+<section class="sec white" id="engine">
+  <div class="wrap">
+    <div class="eng">
+      <div class="vis">
+        <div class="pim bar wipe"><img src="../shared/img/stock/plumbing-pipes.jpg" alt="Plumbing pipes and valves mounted on a brick wall" loading="lazy" class="par"></div>
+        <div class="flt rv" style="--d:.5s"><b>6 Handoffs</b><span>Connected system</span></div>
+      </div>
+      <div>
+        <span class="pill rv"><span>The Titan Revenue Engine™</span></span>
+        <h2 class="rv" style="--d:.08s">Stop losing the opportunities you <span class="ul">already have.</span></h2>
+        <p class="lead rv" style="--d:.14s">Our flagship system for pricing, sales, and dispatch optimization. A six-pillar implementation program that helps home-service companies improve how they handle calls, dispatch work, price solutions, present offers, manage performance, and care for customers.</p>
+        <div class="note rv" style="--d:.2s"><i><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span><b>Hands-on implementation:</b> we work directly with your leadership and team to put the processes into practice. Works within your existing software.</span></div>
+        <div class="btns rv" style="--d:.26s">
+          <a class="btn mag" href="https://titanprofitlabs.com/revenue-engine" target="_blank" rel="noopener">Explore the Engine <span class="ar">→</span></a>
+          <a class="btn ghost mag" href="https://links.titanprofitlabs.com/widget/booking/p13N20k1dTX2A7lWzwgS" target="_blank" rel="noopener">Book a Revenue Review</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HANDOFFS -->
+<section class="hof" id="handoffs">
+  <div class="inner">
+    <div class="wrap">
+      <div class="hd">
+        <div><span class="pill rv">Operational reality</span><h2 class="rv" style="--d:.08s">More leads don't fix<br><span class="grad-t">broken handoffs.</span></h2></div>
+        <p class="rv" style="--d:.16s">Revenue can be lost between the first inquiry and the long-term customer relationship, even when lead generation is working. When handoffs between CSRs, dispatchers, technicians, and managers lack clear standards, opportunities quietly slip away.</p>
+      </div>
+    </div>
+    <div class="track" id="htrack">
+      <article class="hcard rv"><div class="n">HANDOFF<em>01</em></div><h4>Intake point</h4><h3>Unanswered or poorly handled inquiries</h3><p>Calls answered without structured questions, urgency checks, or confident booking frameworks. Qualified prospects leave without an appointment.</p><div class="fr"><b>Friction:</b> Inconsistent qualification &amp; booking</div></article>
+      <article class="hcard rv" style="--d:.06s"><div class="n">HANDOFF<em>02</em></div><h4>Dispatch point</h4><h3>Weak dispatch priorities</h3><p>Dispatchers assigning jobs based merely on "who is closest or available," rather than technical suitability, customer urgency, and revenue capacity.</p><div class="fr"><b>Friction:</b> Reactive schedule filling vs strategic routing</div></article>
+      <article class="hcard rv" style="--d:.12s"><div class="n">HANDOFF<em>03</em></div><h4>Financial point</h4><h3>Pricing disconnected from financial reality</h3><p>Pricebooks copied from local competitors or arbitrary markups, disconnected from actual billable hours, non-billable overhead, and required net margin.</p><div class="fr"><b>Friction:</b> Unrecovered burden and eroded margins</div></article>
+      <article class="hcard rv"><div class="n">HANDOFF<em>04</em></div><h4>Field point</h4><h3>Incomplete customer-focused offers</h3><p>Technicians guessing how to quote in the home, presenting piecemeal line items, or walking away from older equipment without presenting proper solutions.</p><div class="fr"><b>Friction:</b> Inconsistent field presentation &amp; decision-making</div></article>
+      <article class="hcard rv" style="--d:.06s"><div class="n">HANDOFF<em>05</em></div><h4>Management point</h4><h3>Management without actionable measures</h3><p>Owners tracking dozens of vanity CRM numbers with no clear priority, leaving managers unsure what to correct during weekly team check-ins.</p><div class="fr"><b>Friction:</b> Lack of defined weekly operational rhythm</div></article>
+      <article class="hcard rv" style="--d:.12s"><div class="n">HANDOFF<em>06</em></div><h4>Retention point</h4><h3>Poor follow-through &amp; experience</h3><p>No single person responsible for post-service check-ins, unaddressed homeowner friction, and missed repeat customer relationships.</p><div class="fr"><b>Friction:</b> Unowned customer continuity &amp; review recovery</div></article>
+      <article class="hcard end"><span class="pill">The goal</span><h3>The goal isn't just more activity. It's better execution.</h3><a class="btn mag" style="align-self:flex-start" href="https://links.titanprofitlabs.com/widget/booking/p13N20k1dTX2A7lWzwgS" target="_blank" rel="noopener">Book a Revenue Review <span class="ar">→</span></a></article>
+    </div>
+    <div class="hprog"><i id="hprog"></i></div>
+  </div>
+</section>
+
+<!-- BAND 1 -->
+<section class="band" aria-label="Revenue is vanity, profit is sanity">
+  <img class="bimg" src="../shared/img/molten-pour.jpg" alt="" loading="lazy">
+  <div class="wrap">
+    <blockquote class="rv">Revenue is vanity.<br><em class="grad-t">Profit is sanity.</em></blockquote>
+    <cite class="rv" style="--d:.1s">Your trades business doesn't have a volume problem. It has a systems problem.</cite>
+  </div>
+</section>
+
+<!-- LADDER -->
+<section class="sec white" id="programs">
+  <div class="wrap">
+    <div class="hd">
+      <div><span class="pill rv">How our programs are structured</span><h2 class="rv" style="--d:.08s">Three levels. <span class="ul">One climb.</span></h2></div>
+      <p class="lead rv" style="--d:.16s">ServiceTitan training is only one part of what we do. On its own it doesn't fix pricing, team performance, operational inefficiencies or profitability.</p>
+    </div>
+    <div class="ladder">
+      <article class="rung r1 rv tilt"><span class="lvl">01</span><span class="em"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.8 2.2a2 2 0 0 0-1.6 0L2.6 6.1a1 1 0 0 0 0 1.8l8.6 3.9a2 2 0 0 0 1.6 0l8.6-3.9a1 1 0 0 0 0-1.8Z"/><path d="m2 12.6 9.2 4.2a2 2 0 0 0 1.6 0l9.2-4.2"/><path d="m2 17.6 9.2 4.2a2 2 0 0 0 1.6 0l9.2-4.2"/></svg></span><small>Foundation</small><h3>The Lab</h3><p>Bi-weekly group sessions focused on ServiceTitan features and how to actually implement them in your business.</p><span class="bill">Month-to-month</span><a class="more" href="https://titanprofitlabs.com/servicetitan" target="_blank" rel="noopener">More info →</a></article>
+      <article class="rung r2 rv tilt" style="--d:.1s"><span class="lvl">02</span><span class="em"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg></span><small>Growth</small><h3>1:1 Coaching</h3><p>Weekly coaching focused on identifying and solving the real issues holding your business back. Not limited to ServiceTitan—this is about your business as a whole.</p><span class="bill">Month-to-month</span><a class="more" style="color:var(--peach)" href="https://titanprofitlabs.com/coaching" target="_blank" rel="noopener">More info →</a></article>
+      <article class="rung r3 rv tilt" style="--d:.2s"><span class="lvl">03</span><span class="em"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 14 4-4"/><path d="M3.3 19a10 10 0 1 1 17.4 0"/><circle cx="12" cy="14" r="1.2"/></svg></span><small>Scale</small><h3>Titan Revenue Engine</h3><p>Full system and framework implementation across your business, including:</p><ul><li>Pricing models</li><li>Operational systems</li><li>Team execution</li></ul><span class="bill">6-month commitment</span><a class="more" href="https://titanprofitlabs.com/revenue-engine" target="_blank" rel="noopener">More info →</a></article>
+    </div>
+  </div>
+</section>
+
+<!-- COACHING -->
+<section class="sec ivory" id="coaching">
+  <div class="bgword" data-drift style="top:60px">OPERATOR</div>
+  <div class="wrap">
+    <div class="zz">
+      <div class="pim bar wipe"><img src="../shared/img/stock/whiteboard-coaching.jpg" alt="Coach leading a planning session at a sticky-note wall with her team" loading="lazy" class="par"></div>
+      <div>
+        <span class="pill rv">Strategic oversight · Elite 1:1 coaching</span>
+        <h2 class="rv" style="--d:.08s">Smash the <span class="ul">growth plateau.</span></h2>
+        <p class="lead rv" style="--d:.14s">High-touch strategy for $1M-$10M+ operators. Direct access to the architects of the revenue engine. Your trades business doesn't have a volume problem—it has a systems problem. We're here to solve it.</p>
+        <div class="tags rv" style="--d:.2s"><span>Custom Roadmap</span><span>Weekly 1:1</span><span>Sold Hour</span></div>
+        <a class="btn mag rv" style="--d:.26s" href="https://titanprofitlabs.com/coaching" target="_blank" rel="noopener">Apply for 1:1 Coaching <span class="ar">→</span></a>
+      </div>
+    </div>
+
+    <div class="sub-hd">
+      <div><span class="pill rv">The messy middle</span><h3 class="rv" style="--d:.08s">Profit is leaking through the gaps.</h3></div>
+      <p class="rv" style="--d:.14s">You've built something impressive, but your bottom line doesn't reflect the effort. Profit is leaking through the gaps in your operations.</p>
+    </div>
+    <p class="quote-x rv">"Doing more volume without fixing your foundation is just an expensive way to go broke."</p>
+    <div class="pains">
+      <div class="pain rv tilt"><div class="x">01</div><h3>Dispatch Chaos</h3><p>Empty trucks and inefficient routing are killing your billable hours. If your dispatchers aren't playing chess, you're losing money.</p></div>
+      <div class="pain rv tilt" style="--d:.08s"><div class="x">02</div><h3>Pricebook Gaps</h3><p>Outdated pricing and "gut-feeling" estimates. You're undercharging for your value and overpaying for your mistakes.</p></div>
+      <div class="pain rv tilt" style="--d:.16s"><div class="x">03</div><h3>Tech Inconsistencies</h3><p>Your best tech is a rockstar, but your average tech is a liability. Without a repeatable sales process, you're at the mercy of individual talent.</p></div>
+    </div>
+
+    <div class="sub-hd">
+      <div><span class="pill rv">Elite operator framework</span><h3 class="rv" style="--d:.08s">Pricebook · Weekly 1:1 · Scale logic</h3></div>
+    </div>
+    <div class="fw">
+      <div class="fwc rv"><span class="n">01</span><h4>Custom Roadmap</h4><p>We build and implement a tactical deployment plan and frameworks specifically for your market, your team size, and your $20M+ target goals.</p></div>
+      <div class="fwc rv" style="--d:.08s"><span class="n">02</span><h4>Weekly 1:1</h4><p>Weekly coaching sessions where we go over the pain points of the business. We set action items that actually move the business forward.</p></div>
+      <div class="fwc rv" style="--d:.16s"><span class="n">03</span><h4>Sold Hour</h4><p>We look back to move forward. We build out your pricebook to reflect what you actually need to charge in order to meet your profitability goals.</p></div>
+    </div>
+
+    <div class="sub-hd">
+      <div><span class="pill rv">Results</span><h3 class="rv" style="--d:.08s">The metrics that matter.</h3></div>
+      <p class="rv" style="--d:.14s">The coaching isn't an expense. It's a high-yield investment in your legacy.</p>
+    </div>
+    <div class="results">
+      <div class="res rv"><b class="g cu" data-to="5" data-pre="+" data-suf="%">+5%</b><strong>Net profit increase</strong><span>Avg. within 12 months</span></div>
+      <div class="res rv" style="--d:.08s"><b class="cu" data-to="1.4" data-dec="1" data-suf="x">1.4x</b><strong>Lead conversion</strong><span>Optimized sales process</span></div>
+      <div class="res rv" style="--d:.16s"><b class="g cu" data-to="10" data-pre="-" data-suf="%">-10%</b><strong>Op-ex waste</strong><span>Operational efficiency</span></div>
+      <div class="res rv" style="--d:.24s"><b>Elite</b><strong>Market position</strong><span>Unbeatable authority</span></div>
+    </div>
+    <div class="inv rv"><p>Stop leaking profit. <span>Let's fix the foundation and scale.</span></p><a class="btn mag" href="https://titanprofitlabs.com/coaching" target="_blank" rel="noopener">Apply to Secure Your Seat <span class="ar">→</span></a></div>
+  </div>
+</section>
+
+<!-- ON-SITE -->
+<section class="sec white" id="onsite">
+  <div class="wrap">
+    <div class="zz rev">
+      <div class="pim bar wipe"><img src="../shared/img/stock/electrician-hardhat.jpg" alt="Electrician in a hard hat working on a meter" loading="lazy" class="par"></div>
+      <div>
+        <span class="pill rv">Titan on-site training</span>
+        <h2 class="rv" style="--d:.08s">Industrial-strength training for your <span class="ul">entire operation.</span></h2>
+        <p class="lead rv" style="--d:.14s">This is hands-on implementation inside your business. We work with your team in the field and in the office to fix what's not working and build systems that drive real results.</p>
+        <div class="tags rv" style="--d:.2s"><span>Field Technician Mastery</span><span>Office &amp; Dispatch Precision</span><span>Leadership &amp; Management</span></div>
+        <a class="btn dk mag rv" style="--d:.26s" href="https://titanprofitlabs.com/on-site" target="_blank" rel="noopener">Check On-Site Availability <span class="ar">→</span></a>
+      </div>
+    </div>
+    <div class="sub-hd">
+      <div><span class="pill rv">Tactical modules</span><h3 class="rv" style="--d:.08s">Custom-forged curricula for every tier.</h3></div>
+      <p class="rv" style="--d:.14s">Designed for every tier of your organizational hierarchy, from field techs to management.</p>
+    </div>
+    <div class="mods">
+      <div class="mod rv tilt"><div class="ic">01</div><h3>Field Technician Mastery</h3><ul><li>Field CRM adoption &amp; mastery</li><li>Systematic quoting frameworks</li><li>High-conversion in-home sales execution</li></ul></div>
+      <div class="mod rv tilt" style="--d:.08s"><div class="ic">02</div><h3>Office &amp; Dispatch Precision</h3><ul><li>Aggressive call booking rate optimization</li><li>Revenue-driven dispatch logic</li><li>End-to-end workflow automation</li></ul></div>
+      <div class="mod rv tilt" style="--d:.16s"><div class="ic">03</div><h3>Leadership &amp; Management</h3><ul><li>Real-time KPI tracking &amp; visual dashboards</li><li>Radical accountability frameworks</li><li>Scaling protocols (Owner-Exit strategies)</li></ul></div>
+    </div>
+    <div class="adv">
+      <div class="pim wipe"><img src="../shared/img/stock/electrical-panel.jpg" alt="Electrical breaker panel with labelled circuits" loading="lazy" class="par" style="object-position:center"></div>
+      <div class="inr">
+        <span class="pill rv">Real world · not a webinar ghost town</span>
+        <h3 class="rv" style="--d:.08s">The "On-Site" advantage.</h3>
+        <p class="rv" style="--d:.12s">Webinars die in the inbox. Corporate retreats fade in the parking lot. Real transformation happens where the work gets done.</p>
+        <dl>
+          <div class="rv"><dt>Contextual Integration</dt><dd>We use your trucks, your software, and your local market data. No theoretical scenarios—only actual deployments.</dd></div>
+          <div class="rv" style="--d:.08s"><dt>The "Install" Principle</dt><dd>We don't just teach; we install systems. Our team physically configures workflows alongside your operators.</dd></div>
+          <div class="rv" style="--d:.16s"><dt>Immediate Friction Removal</dt><dd>When a tech hits a roadblock during training, we clear it on the spot. No "submit a ticket" delays.</dd></div>
+        </dl>
+        <a class="btn mag" href="https://titanprofitlabs.com/on-site" target="_blank" rel="noopener">Request Training Deployment <span class="ar">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICETITAN LAB -->
+<section class="sec sand" id="lab">
+  <div class="bgword" data-drift style="bottom:20px">LAB</div>
+  <div class="wrap">
+    <div class="st">
+      <div>
+        <span class="pill rv">Titan Profit Lab · ServiceTitan</span>
+        <h2 class="rv" style="--d:.08s">Stop paying for ServiceTitan. <span>Start profiting from it.</span></h2>
+        <p class="lead rv" style="--d:.14s;margin-top:20px">You don't have a ServiceTitan problem. You have a utilization problem. We strip back the noise and build the high-performance habits required to turn ServiceTitan into a profit machine.</p>
+        <ul class="fric">
+          <li class="rv">Leaving 20% margin on the table in the field</li>
+          <li class="rv" style="--d:.06s">CSRs guessing on dispatch priority</li>
+          <li class="rv" style="--d:.12s">Reports that don't match your bank account</li>
+        </ul>
+        <div class="tags topics rv" style="margin-bottom:28px"><span>Field Mobile App</span><span>Call Center</span><span>Flat-Rate Pricebook</span><span>Performance Pay</span><span>Dispatch Priority</span><span>Atlas AI</span></div>
+        <a class="btn dk mag rv" href="https://titanprofitlabs.com/servicetitan" target="_blank" rel="noopener">Apply / Join Now <span class="ar">→</span></a>
+      </div>
+      <div>
+        <div class="benefits">
+          <div class="bn rv tilt"><i></i><h4>Higher Average Tickets</h4><p>Consistent option presentation through a refined pricebook structure.</p></div>
+          <div class="bn rv tilt" style="--d:.06s"><i></i><h4>Better Technician Efficiency</h4><p>Reduced drive times and faster job closure with Field App mastery.</p></div>
+          <div class="bn rv tilt" style="--d:.12s"><i></i><h4>More Booked Calls</h4><p>CSR workflows designed to convert high-value leads with precision.</p></div>
+          <div class="bn rv tilt" style="--d:.18s"><i></i><h4>Stronger Profit Margins</h4><p>Clean data leads to clean decisions. Stop the bleed on every invoice.</p></div>
+        </div>
+        <div class="session rv">
+          <div class="top"><small>How it works · weekly</small><b>90-minute session</b></div>
+          <div class="sbar" id="sbar"><i></i><i></i><i></i></div>
+          <div class="slegend">
+            <div><b>25m</b><strong>Deep Dive</strong><p>Technical breakdown of the specific tool or workflow we're optimizing today.</p></div>
+            <div><b>35m</b><strong>Understanding</strong><p>Live group questions and answers about the topic covered.</p></div>
+            <div><b>30m</b><strong>Application</strong><p>Live implementation within your GO environment. We build while we talk.</p></div>
+          </div>
+          <div class="foot">Weekly high-intensity tactical training. No fluff. Just execution.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KEYNOTES -->
+<section class="sec dark" id="speaking">
+  <div class="bgword" data-drift style="top:40px">STAGE</div>
+  <div class="wrap">
+    <div class="hd">
+      <div><span class="pill rv">Event keynote speaking · now booking for 2026</span><h2 class="rv" style="--d:.08s">The engineering of profit<br><span class="grad-t">on your stage.</span></h2></div>
+      <p class="rv" style="--d:.16s">No theory. Just the mechanical precision of scaling trades businesses. Book an operator who has actually built it. Bringing the TITAN PROFIT energy to your stage.</p>
+    </div>
+    <div class="keys">
+      <div class="key rv tilt"><span class="n">KEYNOTE 01</span><h3>The $10M Blueprint</h3><p>Deconstructing the structural requirements of an eight-figure trades enterprise. From field technician to fleet logistics.</p><ul><li>Workflow Optimization</li><li>Revenue Engine Dynamics</li><li>Exit Strategy Architecture</li></ul></div>
+      <div class="key rv tilt" style="--d:.08s"><span class="n">KEYNOTE 02</span><h3>Kinetic Leadership</h3><p>Moving past management to create a self-correcting culture of elite performers. Momentum is the ultimate lever.</p><ul><li>Command and Control</li><li>Retention Through Result</li><li>Tactical Decision Cycles</li></ul></div>
+      <div class="key rv tilt" style="--d:.16s"><span class="n">KEYNOTE 03</span><h3>Systems of Scale</h3><p>Removing the founder as the bottleneck. Building the automated processes that ensure quality never drops with volume.</p><ul><li>Tech-Stack Integration</li><li>Standardized Operations</li><li>Scalable Service Chains</li></ul></div>
+    </div>
+    <div class="events rv"><span class="lbl">Built for</span><span>Trade Events</span><span>Operator Expos</span><span>Business Summit</span><span>CRM Conventions</span></div>
+    <div class="kfoot rv">
+      <p>If your audience is made up of operators who want real results—not just inspiration—this is a message they'll remember and use.</p>
+      <a class="btn mag" href="https://titanprofitlabs.com/speaking" target="_blank" rel="noopener">Inquire About Events <span class="ar">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDER -->
+<section class="sec ivory" id="founder">
+  <div class="wrap">
+    <div class="fdr">
+      <div class="vis">
+        <div class="arch wipe"><img src="../shared/img/reed-gary.webp" alt="Reed Gary, founder of Titan Profit Labs" loading="lazy" class="par"></div>
+        <div class="flt a rv" style="--d:.4s"><b class="cu" data-to="120" data-suf="+">120+</b><span>Team members scaled</span></div>
+        <div class="flt b rv" style="--d:.55s"><b class="cu" data-to="20" data-suf="+">20+</b><span>Years in industry</span></div>
+      </div>
+      <div>
+        <span class="pill rv">Reed Gary · Founder</span>
+        <h2 class="rv" style="--d:.08s">Operator &gt; Trainer.<br><span class="ul">Built in the trades.</span></h2>
+        <blockquote class="rv" style="--d:.14s">"I didn't learn this in a boardroom. I scaled an organization to over 120 employees through grit, systems, and relentless execution. We're not consultants—we're operators."</blockquote>
+        <p class="story rv" style="--d:.2s">I didn't learn business in a classroom. I built it on the job site. Scaling a trades business from a single truck to 120+ employees isn't about luck—it's about brutal efficiency and ironclad systems. Most coaches just listen to what you're doing. I show you how to execute.</p>
+        <div class="badges rv" style="--d:.26s"><span>Maxwell Leadership Team Certified</span><span>120+ team members scaled</span><span>20+ years industry experience</span></div>
+        <a class="btn dk mag rv" href="https://titanprofitlabs.com/on-site" target="_blank" rel="noopener">Request On-Site Training <span class="ar">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUMMIT -->
+<section class="sec dark" id="summit">
+  <div class="wrap">
+    <div class="hd">
+      <div><span class="pill rv">November 5, 2026 · Vancouver Island</span><h2 class="rv" style="--d:.08s">Titan Leadership <span class="grad-t">Summit.</span></h2></div>
+      <p class="rv" style="--d:.16s">Business owners, managers and community leaders came together on Vancouver Island to work through the decisions that shape how their teams lead and grow.</p>
+    </div>
+    <div class="sbanner rv">
+      <div class="pim wipe"><img src="../shared/img/summit/venue-wide.jpg" alt="Vancouver Island Motorsport Circuit, venue of the Titan Leadership Summit" loading="lazy"></div>
+      <div class="inr"><small>Summit recap</small><h3>Thank you for making the day what it was.</h3><p>From the workshop: three ideas to bring back to your team.</p><a class="btn mag" style="align-self:flex-start" href="https://titanprofitlabs.com/lead" target="_blank" rel="noopener">See the Recap <span class="ar">→</span></a></div>
+    </div>
+    <div class="sgal-hd">
+      <div><span class="pill rv">November 5, 2026</span><h3 class="rv" style="--d:.08s">The Summit in photos.</h3></div>
+      <p class="rv" style="--d:.14s">Moments from the day at the Vancouver Island Motorsport Circuit.</p>
+    </div>
+    <div class="sgal">
+      <figure class="pim ga rv"><img src="../shared/img/summit/summit-01.jpg" alt="Speaker addressing the room at the Titan Leadership Summit" loading="lazy" class="par" style="object-position:center 30%"></figure>
+      <figure class="pim gb wide rv" style="--d:.06s"><img src="../shared/img/summit/summit-06.jpg" alt="Attendees in a roundtable discussion at the summit" loading="lazy" class="par"></figure>
+      <figure class="pim gc rv" style="--d:.12s"><img src="../shared/img/summit/summit-07.jpg" alt="Presenter speaking to summit attendees" loading="lazy" class="par" style="object-position:center 30%"></figure>
+      <figure class="pim gd rv" style="--d:.08s"><img src="../shared/img/summit/summit-04.jpg" alt="Presenter working with an attendee during a workshop exercise" loading="lazy" class="par" style="object-position:center 35%"></figure>
+      <figure class="pim gs wide rv" style="--d:.14s"><img src="../shared/img/summit/venue-square.jpg" alt="Summit venue building at sunset" loading="lazy" class="par"></figure>
+      <figure class="pim gf rv" style="--d:.1s"><img src="../shared/img/summit/summit-08.jpg" alt="Two summit hosts posing together by the windows" loading="lazy" class="par" style="object-position:center 30%"></figure>
+      <figure class="pim gg rv" style="--d:.18s"><img src="../shared/img/summit/summit-10.jpg" alt="Summit host standing by the windows overlooking the track" loading="lazy" class="par" style="object-position:center 30%"></figure>
+      <figure class="pim gh rv" style="--d:.2s"><img src="../shared/img/summit/summit-05.jpg" alt="Speaker presenting to a seated audience" loading="lazy" class="par" style="object-position:center 30%"></figure>
+    </div>
+    <div class="ideas">
+      <div class="idea rv"><small>01 / Organizational leadership</small><h4>Give someone room to lead.</h4><p>Pick one decision that always comes back to you. Give a team member the context and authority to make it, then agree on when they should check in.</p></div>
+      <div class="idea rv" style="--d:.08s"><small>02 / Operational excellence</small><h4>Define what good looks like.</h4><p>Pick a recurring task your team handles inconsistently. Agree on the standard, then make it clear enough that everyone can tell when the work is complete.</p></div>
+      <div class="idea rv" style="--d:.16s"><small>03 / Blueprint for growth</small><h4>Fix the handoff slowing down the work.</h4><p>Find where work waits. Agree on who receives it, what they need to move it forward and when they need it. Test the change for 30 days.</p></div>
+    </div>
+    <div class="speakers">
+      <div class="spk rv"><div class="av"><img src="../shared/img/reed-gary.webp" alt="Reed Gary" loading="lazy"></div><div><small>Titan Profit Labs</small><h4>Reed Gary</h4><p>Reed drew on his experience building a trades company to explore delegation, operating standards and the handoffs that can hold back a growing team.</p></div></div>
+      <div class="spk rv" style="--d:.08s"><div class="av"><img src="../shared/img/summit/gary-chupik.jpg" alt="Gary Chupik" loading="lazy"></div><div><small>Elite Mindset</small><h4>Gary Chupik</h4><p>Gary brought a mental performance coach's perspective to leadership, exploring how timing and perspective shape the choices we make under pressure.</p></div></div>
+      <div class="pim spk-photo wipe"><img src="../shared/img/summit/summit-02-wide.jpg" alt="Speaker presenting on stage at the Titan Leadership Summit" loading="lazy" class="par" style="object-position:center 45%"></div>
+    </div>
+    <div class="thanks rv"><p><b>You made the summit.</b>Take one idea from the summit into your next team conversation. Give it an owner and a date to check what changed.</p><a class="btn ghost" href="https://titanprofitlabs.com/lead" target="_blank" rel="noopener">Summit Details</a></div>
+  </div>
+</section>
+
+<!-- FOUNDRY -->
+<section class="sec white" id="foundry">
+  <div class="wrap">
+    <div class="fnd">
+      <div class="pim bar wipe" style="position:relative"><span class="free">Free tools</span><img src="../shared/img/stock/blueprint-planning.jpg" alt="Hand drafting plans on blueprints" loading="lazy" class="par"></div>
+      <div>
+        <span class="pill rv">Critical tools · Foundry access</span>
+        <h2 class="rv" style="--d:.08s">Titan <span class="ul">Foundry.</span><small>Operational tools for trades businesses.</small></h2>
+        <p class="lead rv" style="--d:.14s">Most trades businesses don't struggle because of demand. They struggle because pricing is inconsistent, systems are reactive, and decisions are made without clear data. Titan Foundry was built to change that.</p>
+        <div class="tools">
+          <div class="tool rv"><i>01</i><div><h4>Burden Analysis</h4><p>Calculate the true cost of every sold hour. We strip away the noise to reveal the raw expense of your operations before a single cent of profit is added.</p></div></div>
+          <div class="tool rv" style="--d:.08s"><i>02</i><div><h4>Overhead Recovery</h4><p>Stop leaking margin into hidden operational costs. Every facility, fleet, and fixed expense is accounted for in your base hourly rate.</p></div></div>
+          <div class="tool rv" style="--d:.16s"><i>03</i><div><h4>Profit Targeting</h4><p>Hardcode your desired net profit into your pricing structure. No more hoping for year-end results—engineered profitability is built into every ticket.</p></div></div>
+        </div>
+        <a class="btn mag rv" href="https://titanprofitlabs.com/titan-foundry" target="_blank" rel="noopener">Access the Free Tools <span class="ar">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec ivory" id="reviews">
+  <div class="wrap">
+    <div class="hd">
+      <div><span class="pill rv">What our clients say</span><h2 class="rv" style="--d:.08s">"Everyone wants to work with Reed.<br><span class="ul">That's his superpower."</span></h2></div>
+    </div>
+    <div class="rmarq"><div class="tr">
+      <div class="rcard"><img src="../shared/img/review-1.jpg" alt="Five-star review from Pranay, Austin TX" loading="lazy"></div>
+      <div class="rcard"><img src="../shared/img/review-2.jpg" alt="Five-star review from Trevor, Phoenix AZ" loading="lazy"></div>
+      <div class="rcard"><img src="../shared/img/review-3.jpg" alt="Five-star review from Brody, Saskatoon" loading="lazy"></div>
+      <div class="rcard"><img src="../shared/img/review-4.jpg" alt="Five-star review from Kyle, Vernon" loading="lazy"></div>
+      <div class="rcard"><img src="../shared/img/review-5.jpg" alt="Five-star review from Asif, Calgary" loading="lazy"></div>
+      <div class="rcard" aria-hidden="true"><img src="../shared/img/review-1.jpg" alt="" loading="lazy"></div>
+      <div class="rcard" aria-hidden="true"><img src="../shared/img/review-2.jpg" alt="" loading="lazy"></div>
+      <div class="rcard" aria-hidden="true"><img src="../shared/img/review-3.jpg" alt="" loading="lazy"></div>
+      <div class="rcard" aria-hidden="true"><img src="../shared/img/review-4.jpg" alt="" loading="lazy"></div>
+      <div class="rcard" aria-hidden="true"><img src="../shared/img/review-5.jpg" alt="" loading="lazy"></div>
+    </div></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec white" id="faq">
+  <div class="wrap">
+    <div class="faq">
+      <div class="side">
+        <span class="pill rv">FAQs</span>
+        <h2 class="rv" style="--d:.08s">Straight answers. <span class="ul">No theory.</span></h2>
+        <p class="lead rv" style="--d:.14s">This is not motivational coaching—it's operational. Still have questions? Book a Revenue Audit and we'll walk through your shop.</p>
+        <a class="btn mag rv" style="margin-top:26px" href="https://links.titanprofitlabs.com/widget/booking/p13N20k1dTX2A7lWzwgS" target="_blank" rel="noopener">Book a Revenue Audit <span class="ar">→</span></a>
+      </div>
+      <div class="acc">
+        <details class="rv" open><summary>Who is Titan Profit Labs for?<i></i></summary><div class="ans"><p>Titan Profit Labs is built for owners and operators of residential trades businesses (HVAC, Plumbing, Electrical, Garage Doors, Pools &amp; Spas, Roofing, Solar, Landscaping, etc.) who are already in motion—but want better results.</p><p>If your business is busy but profit is inconsistent, this is for you.</p></div></details>
+        <details class="rv"><summary>Is this just ServiceTitan training?<i></i></summary><div class="ans"><p>No—ServiceTitan training is only one part of what we do. ServiceTitan is a powerful tool, but on its own it doesn't fix pricing, team performance, operational inefficiencies or profitability.</p><p><b>How our programs are structured:</b></p><div class="prog"><div><b><svg class="ficon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.8 2.2a2 2 0 0 0-1.6 0L2.6 6.1a1 1 0 0 0 0 1.8l8.6 3.9a2 2 0 0 0 1.6 0l8.6-3.9a1 1 0 0 0 0-1.8Z"/><path d="m2 12.6 9.2 4.2a2 2 0 0 0 1.6 0l9.2-4.2"/><path d="m2 17.6 9.2 4.2a2 2 0 0 0 1.6 0l9.2-4.2"/></svg>Foundation – The Lab</b><a href="https://titanprofitlabs.com/servicetitan" target="_blank" rel="noopener">More info</a><br>Bi-weekly group sessions focused on ServiceTitan features and how to actually implement them in your business.</div><div><b><svg class="ficon" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg>Growth – 1:1 Coaching</b><a href="https://titanprofitlabs.com/coaching" target="_blank" rel="noopener">More info</a><br>Weekly coaching focused on identifying and solving the real issues holding your business back. Not limited to ServiceTitan—this is about your business as a whole.</div><div><b><svg class="ficon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 14 4-4"/><path d="M3.3 19a10 10 0 1 1 17.4 0"/><circle cx="12" cy="14" r="1.2"/></svg>Scale – Titan Revenue Engine</b><a href="https://titanprofitlabs.com/revenue-engine" target="_blank" rel="noopener">More info</a><br>Full system and framework implementation across your business, including pricing models, operational systems and team execution.</div></div></div></details>
+        <details class="rv"><summary>What kind of results can I expect?<i></i></summary><div class="ans"><p>That depends on implementation. Most members start to see improvements in:</p><ul><li>Confidence in pricing</li><li>Consistency in the field</li><li>Average ticket size</li><li>Overall control of their operations</li></ul><p>The goal is simple: <b>Turn effort into predictable profit.</b></p></div></details>
+        <details class="rv"><summary>How is this different from other coaching or programs?<i></i></summary><div class="ans"><p>Most programs focus on theory or isolated tactics. Titan Profit Labs focuses on how your systems actually work together, where profit is being lost, and how to fix it in a practical way. This is not motivational coaching—it's operational.</p></div></details>
+        <details class="rv"><summary>Is there a contract or commitment?<i></i></summary><div class="ans"><p><b>Short answer: No—for most members.</b></p><p>For our LAB and GROWTH programs, billing is month-to-month. You can cancel anytime before your next billing cycle.</p><p>For our TITAN REVENUE ENGINE program, there is a 6-month commitment. This is intentional because there is significant implementation involved, and most businesses begin to see meaningful results as ENGINE really starts to rev up around the 3–5 month mark.</p></div></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="cta" id="cta">
+  <div class="h-dark" id="ctadark"><img src="../shared/img/workshop-team.jpg" alt="" loading="lazy"></div>
+  <div class="wrap">
+    <span class="pill rv" style="color:var(--deep)">Take the next step</span>
+    <h2 class="rv" style="--d:.08s;margin-top:18px">Is your shop<br>built <em>to scale?</em></h2>
+    <p class="rv" style="--d:.14s">Stop guesswork. Join the lab where we engineer profitability with mechanical precision.</p>
+    <div class="seats rv" style="--d:.18s">Seats are limited by operational bandwidth.</div>
+    <a class="btn dk mag rv" style="--d:.22s" href="https://links.titanprofitlabs.com/widget/booking/p13N20k1dTX2A7lWzwgS" target="_blank" rel="noopener">Claim Your Audit <span class="ar">→</span></a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ftop">
+      <div><img class="flogo" src="../shared/img/logo.png" alt="Titan Profit Labs" loading="lazy" width="320" height="128"><p class="tagl">The engineering of profit for the trades. Stop operating on gut feeling—start operating on logic.</p></div>
+      <div><h5>Programs</h5><ul>
+        <li><a href="https://titanprofitlabs.com/revenue-engine" target="_blank" rel="noopener">Titan Revenue Engine™</a></li>
+        <li><a href="https://titanprofitlabs.com/coaching" target="_blank" rel="noopener">Elite 1:1 Coaching</a></li>
+        <li><a href="https://titanprofitlabs.com/on-site" target="_blank" rel="noopener">On-Site Training</a></li>
+        <li><a href="https://titanprofitlabs.com/servicetitan" target="_blank" rel="noopener">ServiceTitan Lab</a></li></ul></div>
+      <div><h5>Explore</h5><ul>
+        <li><a href="https://titanprofitlabs.com/speaking" target="_blank" rel="noopener">Keynote Speaking</a></li>
+        <li><a href="https://titanprofitlabs.com/titan-foundry" target="_blank" rel="noopener">Titan Foundry</a></li>
+        <li><a href="https://titanprofitlabs.com/lead" target="_blank" rel="noopener">Leadership Summit</a></li>
+        <li><a href="https://links.titanprofitlabs.com/widget/booking/p13N20k1dTX2A7lWzwgS" target="_blank" rel="noopener">Book a Revenue Audit</a></li></ul></div>
+      <div><h5>Contact</h5><ul>
+        <li>Vancouver, Canada</li>
+        <li><a href="tel:+17786555066">+1-778-655-5066</a></li>
+        <li><a href="mailto:go@titanprofitlabs.com">go@titanprofitlabs.com</a></li>
+        <li><a href="https://titanprofitlabs.com" target="_blank" rel="noopener">www.titanprofitlabs.com</a></li></ul></div>
+    </div>
+    <div class="fbot"><span>© 2026 Said Company Consulting Inc. All rights reserved.</span><a href="https://titanprofitlabs.com/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a></div>
+  </div>
+  <div class="bgword" data-drift>TITAN PROFIT LABS</div>
+</footer>
+
+<script>
+/* ===== Core (no CDN dependency): loader, reveals, count-ups, nav, menu ===== */
+(function(){
+'use strict';
+var D=document,H=D.documentElement,W=window;
+var RM=H.classList.contains('rm');
+W.__tplReady=true;
+function $(s,c){return (c||D).querySelector(s)}
+function $$(s,c){return Array.prototype.slice.call((c||D).querySelectorAll(s))}
+
+/* ---------- Loader ---------- */
+W.__ldDone=false;
+function finish(){
+  if(W.__ldDone)return;W.__ldDone=true;
+  H.classList.remove('ld');var l=$('#loader');if(l)l.style.display='none';
+  if(W.__afterLoader)W.__afterLoader();
+}
+W.__hideLoader=finish;
+if(H.classList.contains('ld')){
+  var L=$('#loader'),bar=$('#loader .track i'),cnt=$('#loader .cnt');
+  var imgs=$$('img').filter(function(i){return i.getAttribute('loading')!=='lazy'});
+  var total=imgs.length+2,done=0,libs=false,winLoaded=false,shown=0,t0=performance.now(),MIN=1700,exited=false;
+  var tick=function(){done++};
+  imgs.forEach(function(im){
+    var dec=function(){(im.decode?im.decode():Promise.resolve()).then(tick,tick)};
+    if(im.complete){im.naturalWidth?dec():tick()}
+    else{im.addEventListener('load',dec,{once:true});im.addEventListener('error',tick,{once:true})}
+  });
+  var onLoad=function(){if(!winLoaded){winLoaded=true;tick()}};
+  if(D.readyState==='complete')onLoad();else W.addEventListener('load',onLoad);
+  var exit=function(){
+    if(exited)return;exited=true;cnt.textContent='100%';bar.style.transform='scaleX(1)';
+    L.classList.add('lx');
+    if(W.__heroIntro)W.__heroIntro();
+    setTimeout(finish,1500);
+  };
+  W.__loaderExit=exit;
+  var frame=function(){
+    if(exited)return;
+    if(!libs&&W.__mainReady){libs=true;tick()}
+    var el=performance.now()-t0;
+    var target=Math.min(done/total,el/MIN);
+    if(el>3800)target=Math.max(target,Math.min(1,(el-3800)/500+target));
+    shown+=(target-shown)*.14;if(target-shown<.004)shown=target;
+    bar.style.transform='scaleX('+shown+')';cnt.textContent=Math.round(shown*100)+'%';
+    if(shown>=1&&el>=MIN){exit();return}
+    requestAnimationFrame(frame);
+  };
+  requestAnimationFrame(frame);
+  setTimeout(exit,4500);
+}
+
+/* ---------- Reveal ---------- */
+var revealEls=$$('.rv,.wipe,.ul,.sbar');
+if(RM||!('IntersectionObserver' in W)){revealEls.forEach(function(e){e.classList.add('in')})}
+else{
+  /* clip-path wipes are observed through their parent (a fully clipped element never intersects) */
+  var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){var t=e.target;if(t.__wipe)t.__wipe.classList.add('in');if(t.matches('.rv,.ul,.sbar,.wipe'))t.classList.add('in');io.unobserve(t)}})},{rootMargin:'0px 0px -8% 0px',threshold:0.05});
+  revealEls.forEach(function(e){if(e.classList.contains('wipe')){var pn=e.parentNode;pn.__wipe=e;io.observe(pn)}else io.observe(e)});
+}
+
+/* ---------- Count-up ---------- */
+function fmt(v,el){return (el.dataset.pre||'')+v.toFixed(+(el.dataset.dec||0))+(el.dataset.suf||'')}
+if(!RM&&'IntersectionObserver' in W){
+  var cus=$$('.cu');
+  cus.forEach(function(el){el.textContent=fmt(0,el)});
+  function runCU(el){if(el.__cu)return;el.__cu=1;cio.unobserve(el);
+    var to=parseFloat(el.dataset.to),t1=performance.now(),dur=1800;
+    (function step(t){var p=Math.min(1,(t-t1)/dur);p=1-Math.pow(1-p,4);el.textContent=fmt(to*p,el);if(p<1)requestAnimationFrame(step);else el.textContent=fmt(to,el)})(t1);
+  }
+  var cio=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting)runCU(e.target)})},{threshold:0,rootMargin:'0px 0px -8% 0px'});
+  cus.forEach(function(e){cio.observe(e)});
+  /* failsafe: any counter already scrolled past (fast scroll / anchor jump) shows its final value */
+  function cuSweep(){cus.forEach(function(el){if(el.__cu)return;var r=el.getBoundingClientRect();if(r.bottom<0){el.__cu=1;cio.unobserve(el);el.textContent=fmt(parseFloat(el.dataset.to),el)}})}
+  W.addEventListener('scroll',cuSweep,{passive:true});setTimeout(cuSweep,800);
+}
+
+/* ---------- Progress line + nav state ---------- */
+var prog=$('#prog'),nw=$('#navwrap'),lastY=0;
+function onScroll(){
+  var y=W.scrollY||H.scrollTop,max=H.scrollHeight-W.innerHeight;
+  prog.style.transform='scaleX('+(max>0?Math.min(1,y/max):0)+')';
+  nw.classList.toggle('scrolled',y>80);
+  if(!D.body.classList.contains('menu-open')){
+    if(y>lastY+6&&y>500)nw.classList.add('hide');else if(y<lastY-6||y<500)nw.classList.remove('hide');
+  }
+  lastY=y;
+}
+W.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* ---------- Mobile menu ---------- */
+var burger=$('#burger'),mm=$('#mmenu');
+function setMenu(open){
+  D.body.classList.toggle('menu-open',open);burger.setAttribute('aria-expanded',open);mm.setAttribute('aria-hidden',!open);
+  burger.setAttribute('aria-label',open?'Close menu':'Open menu');
+  if(W.__lenis){open?W.__lenis.stop():W.__lenis.start()}else{D.body.style.overflow=open?'hidden':''}
+}
+burger.addEventListener('click',function(){setMenu(!D.body.classList.contains('menu-open'))});
+D.addEventListener('keydown',function(e){if(e.key==='Escape'&&D.body.classList.contains('menu-open'))setMenu(false)});
+
+/* ---------- Anchor links ---------- */
+$$('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(ev){
+  var id=a.getAttribute('href');var t=id==='#top'?null:$(id);if(id!=='#top'&&!t)return;ev.preventDefault();
+  if(D.body.classList.contains('menu-open'))setMenu(false);
+  var y=t?t.getBoundingClientRect().top+W.scrollY:0;
+  if(W.__lenis){W.__lenis.scrollTo(y,{duration:1.4})}
+  else{W.scrollTo({top:y,behavior:RM?'auto':'smooth'})}
+})});
+})();
+</script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script defer src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+/* ===== Motion layer (GSAP + ScrollTrigger + Lenis) ===== */
+document.addEventListener('DOMContentLoaded',function(){
+'use strict';
+var D=document,H=D.documentElement,W=window;
+var RM=H.classList.contains('rm');
+var FINE=W.matchMedia('(hover:hover) and (pointer:fine)').matches;
+function $(s,c){return (c||D).querySelector(s)}
+function $$(s,c){return Array.prototype.slice.call((c||D).querySelectorAll(s))}
+if(RM||typeof W.gsap==='undefined'||typeof W.ScrollTrigger==='undefined'){W.__mainReady=true;return}
+gsap.registerPlugin(ScrollTrigger);
+
+/* Lenis smooth scroll */
+var lenis=null;
+if(typeof W.Lenis!=='undefined'){
+  lenis=new Lenis({lerp:.1,smoothWheel:true});
+  W.__lenis=lenis;
+  lenis.on('scroll',ScrollTrigger.update);
+  gsap.ticker.add(function(t){lenis.raf(t*1000)});
+  gsap.ticker.lagSmoothing(0);
+  if(!W.__ldDone)lenis.stop();
+}
+W.__afterLoader=function(){if(lenis)lenis.start();ScrollTrigger.refresh()};
+if(W.__ldDone&&lenis)lenis.start();
+
+/* Hero intro, played as the loader panels split */
+if(!W.__ldDone&&!$('#loader').classList.contains('lx')){
+  gsap.set('#nav',{y:-120,opacity:0});
+  gsap.set('.h-copy h1 .ln>span',{yPercent:110});
+  gsap.set('.h-copy .hp,.hero .hp2',{y:30,opacity:0});
+  gsap.set('.ring',{scale:.6,opacity:0});gsap.set('.ring img',{scale:1.6});
+  gsap.set('.kpi',{scale:.4,opacity:0,y:40});
+  W.__heroIntro=function(){
+    var tl=gsap.timeline({defaults:{ease:'expo.out'},delay:.55});
+    tl.to('#nav',{y:0,opacity:1,duration:1.2},.2)
+      .to('.h-copy h1 .ln>span',{yPercent:0,duration:1.3,stagger:.12},0)
+      .to('.h-copy .hp',{y:0,opacity:1,duration:1.1,stagger:.1},.35)
+      .to('.ring',{scale:1,opacity:1,duration:1.6},.1)
+      .to('.ring img',{scale:1.12,duration:2},.1)
+      .to('.kpi',{scale:1,opacity:1,y:0,duration:1.1,stagger:.16,ease:'back.out(1.7)'},.65)
+      .to('.hero .hp2',{y:0,opacity:1,duration:1,stagger:.1},.8);
+  };
+  /* safety: if loader is force-hidden, make sure hero is fully shown */
+  setTimeout(function(){if(!$('#loader').classList.contains('lx')){W.__heroIntro()}},5200);
+}
+W.__mainReady=true;
+
+var mm=gsap.matchMedia();
+var st=function(trigger,o){return Object.assign({trigger:trigger,start:'top bottom',end:'bottom top',scrub:true},o||{})};
+
+/* hero photo moves slower than scroll */
+gsap.to('.h-photo',{yPercent:18,ease:'none',scrollTrigger:st('.hero',{start:'top top'})});
+mm.add('(min-width:1024px)',function(){
+  gsap.to('#hdark',{'--c1':'58%','--c2':'36%',ease:'none',scrollTrigger:st('.hero',{start:'top top'})});
+  $$('#hvis [data-depth]').forEach(function(el){gsap.to(el,{y:+el.dataset.depth,ease:'none',scrollTrigger:st('.hero',{start:'top top'})})});
+  gsap.to('.h-copy',{y:90,ease:'none',scrollTrigger:st('.hero',{start:'top top'})});
+  gsap.fromTo('#ctadark',{'--c1':'80%','--c2':'66%'},{'--c1':'68%','--c2':'54%',ease:'none',scrollTrigger:st('.cta')});
+});
+
+/* mouse parallax on hero (desktop) */
+if(FINE){
+  var hero=$('.hero');
+  var movers=$$('[data-m]').map(function(el){return{k:+el.dataset.m,x:gsap.quickTo(el,'x',{duration:.9,ease:'power3'}),y:gsap.quickTo(el,'y',{duration:.9,ease:'power3'})}});
+  hero.addEventListener('mousemove',function(e){var r=hero.getBoundingClientRect();var nx=(e.clientX-r.left)/r.width-.5,ny=(e.clientY-r.top)/r.height-.5;movers.forEach(function(m){m.x(nx*m.k);m.y(ny*m.k)})});
+  hero.addEventListener('mouseleave',function(){movers.forEach(function(m){m.x(0);m.y(0)})});
+}
+
+/* inner-image parallax */
+$$('img.par').forEach(function(img){
+  gsap.set(img,{scale:1.15});
+  gsap.fromTo(img,{yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:st(img.parentNode)});
+});
+/* full-width bands */
+$$('.band').forEach(function(b){gsap.fromTo($('.bimg',b),{yPercent:-10},{yPercent:10,ease:'none',scrollTrigger:st(b)})});
+/* outline words drift horizontally */
+$$('[data-drift]').forEach(function(w,i){
+  var r=i%2;gsap.fromTo(w,{xPercent:r?-30:5},{xPercent:r?5:-30,ease:'none',scrollTrigger:st(w.parentNode)});
+});
+/* floating stat cards at their own depth */
+$$('.flt').forEach(function(f,i){gsap.to(f,{y:i%2?-50:-90,ease:'none',scrollTrigger:st(f.parentNode)})});
+
+/* handoffs: horizontal pinned scroll (desktop + fine pointer only) */
+mm.add('(min-width:1024px) and (hover:hover) and (pointer:fine)',function(){
+  var track=$('#htrack'),sec=$('#handoffs'),hp=$('#hprog');
+  sec.classList.add('pinned');
+  $$('.hcard',track).forEach(function(c){c.classList.add('in');c.style.transition='none'});
+  var dist=function(){return Math.max(0,track.scrollWidth-W.innerWidth)};
+  var tw=gsap.to(track,{x:function(){return -dist()},ease:'none',scrollTrigger:{trigger:sec,start:'top top',end:function(){return '+='+dist()},pin:true,scrub:.6,invalidateOnRefresh:true,anticipatePin:1,
+    onUpdate:function(s){hp.style.transform='scaleX('+s.progress+')'}}});
+  $$('.hcard',track).forEach(function(c,i){gsap.from(c,{rotate:i%2?3:-3,y:40,ease:'none',scrollTrigger:{trigger:c,containerAnimation:tw,start:'left right',end:'left 65%',scrub:true}})});
+  return function(){sec.classList.remove('pinned');gsap.set(track,{clearProps:'x'})};
+});
+
+/* magnetic buttons + card tilt (desktop) */
+if(FINE){
+  $$('.mag').forEach(function(b){
+    var xT=gsap.quickTo(b,'x',{duration:.5,ease:'power3'}),yT=gsap.quickTo(b,'y',{duration:.5,ease:'power3'});
+    b.addEventListener('mouseenter',function(){if(!b.classList.contains('rv')||b.classList.contains('in'))b.style.transition='opacity 1s,background .3s,box-shadow .3s'});
+    b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect();xT((e.clientX-r.left-r.width/2)*.28);yT((e.clientY-r.top-r.height/2)*.38)});
+    b.addEventListener('mouseleave',function(){xT(0);yT(0)});
+  });
+  $$('.tilt').forEach(function(c){
+    c.addEventListener('mouseenter',function(){if(c.classList.contains('in'))c.style.transition='opacity 1s,box-shadow .4s'});
+    c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect();var nx=(e.clientX-r.left)/r.width-.5,ny=(e.clientY-r.top)/r.height-.5;
+      gsap.to(c,{rotateY:nx*8,rotateX:-ny*8,transformPerspective:900,duration:.5,ease:'power2.out'})});
+    c.addEventListener('mouseleave',function(){gsap.to(c,{rotateY:0,rotateX:0,duration:.8,ease:'elastic.out(1,.5)'})});
+  });
+}
+W.addEventListener('load',function(){ScrollTrigger.refresh()});
+});
+</script>
+</body>
+</html>
